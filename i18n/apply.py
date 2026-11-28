@@ -52,7 +52,8 @@ NOISE = [
     re.compile(r'(?i)^\s*(CREATE|SELECT|INSERT|UPDATE|DELETE|ALTER|PRAGMA|DROP)\b'),
     re.compile(r'\\"|\{|\}'),
     re.compile(r'\b(?:Locale\.|format\(|DateFormatter|SimpleDateFormat)\b'),
-    re.compile(r'^[A-Za-z ]*(?:MMM|yyyy|HH|mm|ss|dd)[A-Za-z ]*$'),
+    # 日期格式串（必须整串只有格式记号，避免误伤含 mm/ss/dd 的普通句子）
+    re.compile(r'^[\s,:/.-]*(?:MMM|yyyy|HH|mm|ss|dd|EEEE|d)[\s,:/.-]*$'),
     re.compile(r'\|'),
     re.compile(r'^(?:Zenith )?Log\b'),
 ]
@@ -73,8 +74,22 @@ def is_candidate(s):
     words = s.split()
     if len(words) >= 2 and re.search(r'[A-Za-z]{2,}', s):
         return True
-    return s.strip() in SHORT_WORDS
+    return True
 
+
+
+UI_CONTEXT = re.compile(
+    r'(?:Text\(|text\s*=\s*|title\s*=\s*|label\s*=\s*|name\s*=\s*|description\s*=\s*|'
+    r'subtitle\s*=\s*|summary\s*=\s*|message\s*=\s*|contentDescription\s*=\s*|'
+    r'PreferenceCategory\(|GroupHeader\(|fallbackContentDescriptions|'
+    r'snackbar|Toast\s*\.|\.setContentTitle\(|\.setContentText\(|'
+    r'placeholder\s*=\s*|supportingText\s*=\s*|headline\s*=\s*)\s*$'
+)
+
+
+def is_ui_context(src, pos):
+    head = src[max(0, pos - 60):pos]
+    return bool(UI_CONTEXT.search(head))
 
 def iter_kt(repo):
     root = os.path.join(repo, 'app', 'src', 'main')
@@ -98,6 +113,8 @@ def extract(repo):
             line = src[line_start: src.find('\n', m.start())]
             if LOG_HINT.search(line) and 'Text(' not in line:
                 continue
+            if ' ' not in lit.strip() and not is_ui_context(src, m.start()):
+                continue
             rec = seen.setdefault(lit, {'n': 0, 'files': set()})
             rec['n'] += 1
             rec['files'].add(rel)
@@ -111,6 +128,10 @@ PROTECT = [
     re.compile(r'"([^"]*)"\s*(?:==|!=)'),
     re.compile(r'(?:startsWith|endsWith|contains|equals|getString|getBoolean|getInt|getLong|getStringSet|put|remove|has|removeFirstOccurrence|indexOf)\s*\(\s*"([^"]*)"'),
     re.compile(r'"([^"]*)"\s*->'),
+    # 导航路由：createRoute("Features") 这类是路由键，不是界面文字
+    re.compile(r'createRoute\s*\(\s*"([^"]*)"'),
+    re.compile(r'route\s*==\s*"([^"]*)"'),
+    re.compile(r'route\.startsWith\s*\(\s*"([^"]*)"'),
 ]
 
 

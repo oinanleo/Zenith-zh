@@ -2173,3 +2173,266 @@ Your name, bio, avatar or banner \u2022 Raw QR / NFC values \u2022 App package n
 # Zenith v1.6.4\n[QOL]\n## What's New\n* ✨ Added Gleam major update badge and interactive changelog viewer in About.\n* 🎨 Enhanced image rendering inside changelog dialogs and bottom sheets.\n* 🚀 Improved Guided Path onboarding animations.	# Zenith v1.6.4\n[体验优化]\n## 新增内容\n* ✨ 在「关于」中加入 Gleam 大版本更新徽章和可交互的更新日志查看器。\n* 🎨 优化更新日志弹窗和底部面板中的图片渲染。\n* 🚀 改进引导路径的动画。
 # Zenith v1.6.3.1\n[Bug Fixes]\n* 🐛 Bug fixes and stability improvements.	# Zenith v1.6.3.1\n[问题修复]\n* 🐛 修复若干问题并提升稳定性。
 # Zenith v1.6.3\n[Performances]\n* 🚀 Performance optimizations and dependency updates.	# Zenith v1.6.3\n[性能]\n* 🚀 性能优化与依赖更新。
+Unknown ViewModel class	未知的 ViewModel 类
+Emergency access uses	紧急访问次数
+Exit app automatically when session ends	会话结束时自动退出应用
+Fortress Builder	堡垒建造者
+Level Progress	等级进度
+Limited Access	受限访问
+Moderate Access	中等访问
+Reminders to turn off Zenith accessibility before using banking apps	使用银行应用前提醒关闭 Zenith 无障碍服务
+Show shield screen when a session ends	会话结束时显示护盾页面
+Usage Access required	需要「使用情况访问」权限
+A web session sneaked into tracking	有网页会话混进了记录
+Access Granted	已授予权限
+Accessibility Active Notification	无障碍服务运行通知
+Accessibility Active Warning	无障碍服务运行警告
+Accessibility Mode	无障碍模式
+Accessibility Required	需要无障碍服务
+Accessibility service is required to detect apps	检测应用需要无障碍服务
+Add	添加
+Add Alarm	添加闹钟
+Add Goal	添加目标
+Add Item	添加条目
+Add Schedule	添加计划
+Add Tag	添加标签
+Add an extra Android step before Zenith can be uninstalled	卸载 Zenith 前多要求一步 Android 确认
+Add another type	再添加一种类型
+Add keyword	添加关键词
+Add tag manually	手动添加标签
+Allow Do Not Disturb access in settings	在设置中允许勿扰访问
+Allow pausing to access apps freely	允许暂停期间自由访问应用
+App Immortal	应用不死鸟
+Backup Successful	备份成功
+Build mindfulness by exiting apps early	通过提前退出应用培养觉察
+Calendar Access	日历访问权限
+Camera permission is required to scan QR codes	扫描二维码需要相机权限
+Camera permission is required to scan a saved QR code	扫描已保存的二维码需要相机权限
+Camera permission required	需要相机权限
+Checks less often when your battery is low	电量低时检查频率降低
+Complete a Pomodoro focus session	完成一次番茄钟专注会话
+Complete the mission to dismiss the alarm	完成任务才能关掉闹钟
+Core system apps are hidden	核心系统应用已隐藏
+Dismiss Missions	解除任务
+Dismiss an uninstalled app	忽略已卸载的应用
+Dismiss mission	解除任务
+Enable expressive colors	启用表现力配色
+Enable the session usage overlay	启用会话使用浮层
+End Pomodoro Session	结束番茄钟会话
+End Session	结束会话
+Eternal Fortress	永恒堡垒
+Expressive Color Set	表现力配色组
+Finish a Pause Point task to dismiss the alarm	完成一个暂停点任务才能关掉闹钟
+Fix missing or incorrect usage history	修复缺失或错误的使用历史
+Fix usage sync issues with system logs	用系统日志修复使用同步问题
+Focus in timed sessions with breaks	在带休息的定时会话中专注
+Get a weekly breakdown comparing your focus trends across the week	每周对比你的专注趋势变化
+GitHub Issues	GitHub 问题反馈
+Grant Access	授予权限
+Grant Calendar Access permission in Settings to enable	在设置中授予日历访问权限即可启用
+Grant Permission	授予权限
+How often to check when overlay is hidden	浮层隐藏时多久检查一次
+Immediately trigger the alarm full screen overlay	立即触发全屏闹钟浮层
+Immediately trigger the full screen caller overlay	立即触发全屏提醒浮层
+Immediately trigger the new update bottom sheet	立即触发新版更新面板
+In progress	进行中
+Join Community	加入社区
+Less precise than Zenith	不如 Zenith 精确
+Limited Accessibility Mode	限制版无障碍模式
+Location inaccessible	位置无法访问
+Manage required and optional system permissions	管理必需与可选的系统权限
+Max Responsiveness	最高响应速度
+Missed Alarm	错过的闹钟
+Missing data	数据缺失
+Missing language data	缺少语言数据
+No category assigned yet	还没有分类
+Notification access is required to block notifications	拦截通知需要通知使用权
+Open Wireless Settings	打开无线设置
+Open the initial permission onboarding sheet	打开最初的权限引导面板
+Overlay Hidden	浮层已隐藏
+Pause Session	暂停会话
+Pauseable Session	可暂停的会话
+Permissions Required	需要权限
+Persistent reminder when Zenith accessibility service is active	Zenith 无障碍服务运行时保持提醒
+Pick a duration to add to the rotation	选一个时长加入轮换
+Pick a grid size to add to the rotation	选一个网格尺寸加入轮换
+Pick a round count to add to the rotation	选一个轮数加入轮换
+Pick a step count to add to the rotation	选一个步数加入轮换
+Please add at least one app goal first	请先添加至少一个应用目标
+Please enable Calendar Access permission in Settings	请在设置中授予日历访问权限
+Please grant Notification Access in settings	请在设置中授予通知使用权
+Please grant all permissions to continue	请授予全部权限以继续
+Progress to Unlock	进度解锁
+Receive a daily summary of your total focus time and screen usage each evening	每晚收到一份专注总时长与屏幕使用的摘要
+Require Accessibility Service to be granted for permission checks	权限检查要求先授予无障碍服务
+Resume Session	恢复会话
+Selected apps require a puzzle to access	所选应用需通过拼图才能访问
+Session History	会话历史
+Session Machine	会话机器
+Session Overlay	会话浮层
+Session Usage Overlay	会话使用浮层
+Sessions before a long break	长休息前的会话数
+Show a persistent warning notification when accessibility service is active	无障碍服务运行时显示常驻警告通知
+Show less	收起
+Show your current calendar event with progress during app delay	应用延迟打开时显示当前日历事件及进度
+Solve a math problem to dismiss	算一道题才能关闭
+Some required permissions are not granted	部分必需权限尚未授予
+System tools and everyday essentials	系统工具与日常必备
+Tap the info button across screens	在各页面点按信息按钮
+This session	本次会话
+Total sessions to complete	完成所需的会话总数
+Trigger Permission Sheet	触发权限面板
+Type a website name to add more	输入网站名称以添加更多
+Video Progress	视频进度
+Wake Mission	叫醒任务
+Weekly Trend Progress	周趋势进度
+Zenith Accessibility Active	Zenith 无障碍服务运行中
+Apps	应用
+Dismiss	关闭
+Limits	上限
+Websites	网站
+Default	默认
+Equipped	已装备
+Grant	授予
+Hours	小时
+Lockdown	锁定
+Minutes	分钟
+Notifications	通知
+Progress	进度
+Snapshot	快照
+System	系统
+Website	网站
+Achievements	成就
+Appearance	外观
+Bonus	额外
+Categories	分类
+Color	颜色
+Correct!	正确！
+Daily	每日
+Database	数据库
+Developer	开发者
+Expand	展开
+Features	功能
+File	文件
+Hourly	每小时
+Hue	色相
+Icon	图标
+Info	信息
+Live	实时
+Nevermind	算了
+Open	打开
+Partial	部分支持
+Performance	性能
+Piechart	饼图
+Pomodoro	番茄钟
+Preinstalled	预装
+Presets	预设
+Preview	预览
+Recent	最近
+Statistics	统计
+Suggested	建议
+Suggestions	建议
+Trend	趋势
+Untested	未测试
+Weekly	每周
+3h 30m	3 小时 30 分
+Bedtime	就寝
+Before	之前
+Bio	简介
+Blacklist	黑名单
+Body	正文
+Border	边框
+Break	休息
+Brightness	亮度
+Camera	相机
+Category	分类
+Center	居中
+Change	更改
+Cleaner	清理器
+Cons	缺点
+Current	当前
+Customize	自定义
+Description	描述
+Disabled	已停用
+Display	显示
+Duration	时长
+Earlier	更早
+Elevated	浮起
+End	结束
+Error	错误
+Filled	填充
+Floater	浮标
+General	通用
+Grade	评级
+Granted	已授予
+Headline	标题
+Heatmap	热力图
+Highlight	亮点
+Historian	史官
+Hold	长按
+Insights	洞察
+Interceptor	拦截器
+Large	大
+Left	左
+Leisure	休闲
+Less	更少
+Level	等级
+Lifetime	累计
+Logs	日志
+Long	长
+Medium	中
+Monthly	每月
+More	更多
+Name	名称
+New	新
+Now	现在
+Nudges	提醒
+Opacity	不透明度
+Operator	运算符
+Other	其他
+Outlined	描边
+Overachiever	超额完成者
+Pathfinder	探路人
+Permissions	权限
+Proceed	继续
+Productive	高效
+Profile	我的
+Pros	优点
+Protection	保护
+Repeat	重复
+Restart	重启
+Restore	恢复
+Right	右
+Rotation	旋转
+Roundness	圆角
+Saturation	饱和度
+Scale	比例
+Scheduler	调度器
+Selected	已选
+Sessions	会话
+Slant	倾斜
+Small	小
+Social	社交
+Speak	朗读
+States	状态
+Steps	步数
+Storage	存储
+Tap	点按
+Taskmaster	任务大师
+Test	测试
+Text	文本
+Text-to-Speech	文字转语音
+Theming	主题
+Tiers	等级
+Titles	称号
+Tonal	色调
+Total	总计
+Triggers	触发条件
+Uncategorized	未分类
+Understood	明白了
+Utilities	实用工具
+Vibrate	振动
+Weight	字重
+Whitelist	白名单
+Width	宽度
+Yearly	每年

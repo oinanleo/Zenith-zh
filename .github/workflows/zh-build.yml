@@ -82,9 +82,9 @@ jobs:
         run: |
           set -euo pipefail
           python3 self/i18n/apply.py apply \
-            --repo src --dict self/i18n/dict.tsv --dest zh --owner oinanleo --reponame Zenith-zh
+            --repo src --dict self/i18n/dict.tsv --rules self/i18n/rules.tsv --skip self/i18n/skip.txt --dest zh --owner oinanleo --reponame Zenith-zh
           python3 self/i18n/apply.py pending \
-            --repo src --dict self/i18n/dict.tsv --out /tmp/pending.txt
+            --repo src --dict self/i18n/dict.tsv --rules self/i18n/rules.tsv --skip self/i18n/skip.txt --out /tmp/pending.txt
           PENDING=$(head -1 /tmp/pending.txt)
           echo "PENDING=$PENDING" >> "$GITHUB_ENV"
           echo "$PENDING"

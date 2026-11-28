@@ -1,0 +1,109 @@
+name: zh-build
+
+# 每次官方发新版，把 i18n 词典重新套用到新源码上，编出中文 APK。
+# 从不 merge 上游改动 —— 无冲突可维护。
+on:
+  schedule:
+    - cron: '0 19 * * *'   # UTC 19:00 = 北京时间 03:00
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: '指定官方 tag（留空=自动取最新非预发布版）'
+        required: false
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    env:
+      UPSTREAM: 1372Slash/Zenith
+      MY_REPO: ${{ github.repository }}
+    steps:
+      - name: 取最新官方 release
+        id: up
+        run: |
+          TAG="${{ github.event.inputs.tag }}"
+          if [ -z "$TAG" ]; then
+            TAG=$(curl -s "https://api.github.com/repos/$UPSTREAM/releases" \
+              | jq -r '[.[] | select(.prerelease==false)][0].tag_name')
+          fi
+          echo "tag=$TAG" >> $GITHUB_OUTPUT
+          echo "官方版本: $TAG"
+          if curl -s "https://api.github.com/repos/${{ github.repository }}/releases/tags/${TAG}-zh.1" | jq -e .id >/dev/null 2>&1; then
+            echo "已构建过 $TAG，跳过"
+            echo "skip=1" >> $GITHUB_OUTPUT
+          fi
+
+      - uses: actions/checkout@v4
+        if: steps.up.outputs.skip != '1'
+        with:
+          repository: ${{ env.UPSTREAM }}
+          ref: ${{ steps.up.outputs.tag }}
+          path: src
+
+      - uses: actions/checkout@v4
+        if: steps.up.outputs.skip != '1'
+        with:
+          path: i18n-repo
+
+      - uses: actions/setup-java@v4
+        if: steps.up.outputs.skip != '1'
+        with:
+          distribution: temurin
+          java-version: '21'
+
+      - name: 套用词典生成中文源码
+        if: steps.up.outputs.skip != '1'
+        run: |
+          cd i18n-repo
+          python3 i18n/apply.py apply --repo ../src --dict i18n/dict.tsv --dest ../zh --reponame Zenith
+          python3 i18n/apply.py pending --repo ../src --dict i18n/dict.tsv --out pending.txt
+          cat pending.txt | head -1
+
+      - name: 改版本号（避免和官方版混淆，也让 Obtainium 认得出更新）
+        if: steps.up.outputs.skip != '1'
+        run: |
+          cd zh
+          VN="${{ steps.up.outputs.tag }}"
+          VN="${VN#v}"
+          sed -i "s/versionName = \"[^\"]*\"/versionName = \"${VN}-zh.1\"/" app/build.gradle.kts
+          sed -i "s/versionCode = [0-9]*/versionCode = 100${VN//./}/" app/build.gradle.kts
+          grep -n 'versionName\|versionCode' app/build.gradle.kts | head -3
+
+      - name: 编译
+        if: steps.up.outputs.skip != '1'
+        run: |
+          cd zh
+          chmod +x gradlew
+          ./gradlew :app:assembleFullRelease --no-daemon --stacktrace
+
+      - name: 签名
+        if: steps.up.outputs.skip != '1'
+        env:
+          KS_B64: ${{ secrets.ZH_KEYSTORE_B64 }}
+          KS_PASS: ${{ secrets.ZH_KEYSTORE_PASS }}
+          KS_ALIAS: ${{ secrets.ZH_KEY_ALIAS }}
+        run: |
+          echo "$KS_B64" | base64 -d > /tmp/zh.jks
+          APK=$(find zh/app/build/outputs/apk/full/release -name '*.apk' | head -1)
+          echo "unsigned: $APK"
+          $ANDROID_HOME/build-tools/$(ls $ANDROID_HOME/build-tools | tail -1)/apksigner sign \
+            --ks /tmp/zh.jks --ks-pass pass:"$KS_PASS" --key-pass pass:"$KS_PASS" \
+            --ks-key-alias "$KS_ALIAS" --out /tmp/zenith-zh.apk "$APK"
+          $ANDROID_HOME/build-tools/$(ls $ANDROID_HOME/build-tools | tail -1)/apksigner verify /tmp/zenith-zh.apk && echo signed-ok
+
+      - name: 发 release
+        if: steps.up.outputs.skip != '1'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          TAG="${{ steps.up.outputs.tag }}-zh.1"
+          cp /tmp/zenith-zh.apk "Zenith-full-zh.apk"
+          sha256sum Zenith-full-zh.apk > Zenith-full-zh.apk.sha256
+          gh release create "$TAG" Zenith-full-zh.apk Zenith-full-zh.apk.sha256 \
+            --repo "$MY_REPO" \
+            --title "Zenith ${TAG#v} 中文版" \
+            --notes "$(head -1 i18n-repo/pending.txt)
+          基于官方 ${{ steps.up.outputs.tag }} 编译，仅替换界面文案。首次安装需卸载官方版（签名不同）。"

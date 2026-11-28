@@ -1,0 +1,281 @@
+# 英文原文	中文	[可选：限定目录前缀]
+# 第 1 批：主干界面高频文案（P0）
+Cancel	取消
+Save	保存
+Delete	删除
+Clear	清除
+Remove	移除
+Reset	重置
+Edit	编辑
+Done	完成
+Continue	继续
+Close	关闭
+Close App	关闭应用
+Back	返回
+Back to Alarm	返回闹钟
+Settings	设置
+Search apps...	搜索应用…
+Clear search	清除搜索
+New tab	新标签页
+Switch tabs	切换标签页
+Locked	已锁定
+Unlocked	已解锁
+Almost Unlocked	即将解锁
+Enabled once	启用一次
+Currently disabled	当前已停用
+Spotted once	已发现一次
+Today	今天
+Yesterday	昨天
+All	全部
+All tags	所有标签
+Focus	专注
+Streak	连续天数
+Best Streak	最长连续
+Usage	使用
+Usage Stats	使用统计
+Hourly Usage	每小时使用
+Tap a bar for details	点按柱状图查看详情
+used today	今日已用
+screen off	息屏
+Shield	护盾
+Shields	护盾
+Active Shields	生效中的护盾
+Add Shield	添加护盾
+Reels Shield	短视频护盾
+Redirect Shield	跳转护盾
+Pause Point	暂停点
+Mindful Pause	正念暂停
+Grace Period	宽限期
+Grace Period settings are edit-locked (one change per week). ${getCooldownText(prefs)}	宽限期设置已锁定编辑（每周只能改一次）。${getCooldownText(prefs)}
+Failed to update grace period	更新宽限期失败
+Tamper Protection	防篡改保护
+Emergency Uses	紧急使用次数
+Emergency Use: Select Duration	紧急使用：选择时长
+How long do you want to use it?	你想使用多久？
+Bypass Restrictions	绕过限制
+App Opening Delay	应用打开延迟
+Overlay Appearance	浮层外观
+Daily Screen Time Target	每日屏幕时间目标
+Data Management	数据管理
+Data Repairment	数据修复
+Database Records	数据库记录
+System Usage Fetch	系统使用情况获取
+Privacy & Data	隐私与数据
+Privacy & Data Guarantees	隐私与数据保障
+User Profile	用户资料
+User Apps	用户应用
+System Apps	系统应用
+Preinstalled Apps	预装应用
+Private & Hidden Apps	隐私与隐藏应用
+Allowed Apps	允许的应用
+Blocked Apps	拦截的应用
+Choose Apps	选择应用
+Other Apps	其他应用
+App Categories	应用分类
+App Detail	应用详情
+App Atlas	应用图集
+App Streaker	应用连击
+Your custom category	你的自定义分类
+Custom	自定义
+Overlay	浮层
+Blocking Mode	拦截模式
+Auto Quit	自动退出
+Banking App Safety	银行应用安全
+Battery Saver	省电模式
+Bedtime Mode	就寝模式
+Bedtime & Wind Down	就寝与放松
+Bedtime is in 30 minutes. Prepare and get ready for bed.	还有 30 分钟就该睡觉了，收拾一下准备休息。
+Evening Active	晚间活跃
+Early Bird	早起鸟
+Night Owl	夜猫子
+Day Runner	日行者
+Goal Pursuit	目标追求
+Goal Reminders	目标提醒
+Active Goals	进行中的目标
+Achievement unlocked	成就已解锁
+Rewards	奖励
+Reward	奖励
+Routine	日常安排
+Routines	日常安排
+Accessibility Service	无障碍服务
+Accessibility Service Off	无障碍服务已关闭
+Open Settings	打开设置
+NFC is turned off	NFC 已关闭
+Check update on start	启动时检查更新
+Automatically check for updates when the app starts	应用启动时自动检查更新
+Apply Settings	应用设置
+Apply settings first before leaving	离开前请先应用设置
+Cannot change time during lockdown	锁定期间无法修改时间
+Changelog History	更新日志
+Backup Failed	备份失败
+Add Sub Task	添加子任务
+Goal	目标
+Alarm	闹钟
+Alarm alerts	闹钟提醒
+Alarm Collector	闹钟收集器
+Screen Time	屏幕时间
+Screen time	屏幕时间
+Dashboard	仪表盘
+Home	主页
+History	历史记录
+Details	详情
+Confirm	确认
+Skip	跳过
+Next	下一步
+Retry	重试
+Later	稍后
+Never	从不
+Always	总是
+Other Websites	其他网站
+short-video app	短视频应用
+Check your to-do list for a quick win!	看看待办清单，快速搞定一件事！
+A small step today is a big leap tomorrow.	今天的一小步，是明天的一大步。
+Eye Care	护眼
+7 days	7 天
+30 days	30 天
+100 days	100 天
+200 days	200 天
+365 days	365 天
+15 days	15 天
+14 days	14 天
+5 days	5 天
+3 days	3 天
+50 days	50 天
+14 nights	14 晚
+7 nights	7 晚
+15 sec	15 秒
+30 sec	30 秒
+10 sec	10 秒
+3 sec	3 秒
+5 sec	5 秒
+1 min	1 分钟
+2 min	2 分钟
+3 min	3 分钟
+5 min	5 分钟
+1 min	1 分钟
+1 alarm	1 个闹钟
+1 goal	1 个目标
+1 schedule	1 个计划
+1 session	1 次会话
+10 apps	10 个应用
+1 reel	1 条短视频
+1 reel today	今天 1 条短视频
+$count reels	$count 条短视频
+$selectedCount selected	已选 $selectedCount 项
+$bonusUsesLeft left	剩余 $bonusUsesLeft 次
+$it apps	$it 个应用
+$minutes mins	$minutes 分钟
+Every 1 Hour	每 1 小时
+Every 2 Hours	每 2 小时
+Every 6 Hours	每 6 小时
+Every 12 Hours	每 12 小时
+Every 24 Hours	每 24 小时
+Every 30 Minutes	每 30 分钟
+data management	数据管理
+Copy	复制
+Complete your app goals to earn shield access.	完成应用目标，解锁护盾权限。
+Custom sound selected	已选自定义提示音
+Customize Home	自定义主页
+DB Log Viewer	数据库日志查看器
+Daily Focus Recap	每日专注回顾
+Day Start Time	一天开始时间
+Deep Focus	深度专注
+Do one small productive thing now.	现在就做一件小事。
+Don't show this again	不再显示
+Edit Global Screen Time	编辑全局屏幕时间
+Edit Profile Level	编辑等级资料
+Editing is currently restricted	当前不允许修改
+End Overlay	结束浮层
+End Time	结束时间
+Enter website URL...	输入网站地址…
+Escape Artist	逃脱大师
+Export failed	导出失败
+Finalizing permission...	正在完成权限设置…
+First Pin	第一枚徽章
+Floating Tab Bar	浮动标签栏
+Focus Starter	专注入门
+GS Flex Customizer	GS Flex 定制
+GS Flex Designer	GS Flex 设计器
+Get notified before limit is reached	接近上限时提醒我
+Goal Caller Overlay	目标提醒浮层
+Goal Getter	目标达成者
+Got it, let's continue	知道了，继续
+Gradual Volume	音量渐强
+Have you had enough water today?	今天喝水够了吗？
+Hot Streak	火热连续
+How it works	工作原理
+How should we call you?	我们该怎么称呼你？
+Info Hunter	信息猎人
+Intercept Service	拦截服务
+It's $alarmTime!	到 $alarmTime 了！
+It's Time!	时间到了！
+Language for spoken alarm alerts	闹钟语音提醒的语言
+Limit only	仅限制
+Limit reached	已达上限
+Local Storage & Cloud Backup	本地存储与云备份
+Locked during lockdown hours	锁定时段内已锁定
+Logs copied to clipboard	日志已复制到剪贴板
+Loyal Tracker	忠实记录者
+M3 Expressive Editor	M3 Expressive 编辑器
+Match the sequence	按顺序点击
+Mindful Gateway	正念之门
+Mindful Gateway Defaults	正念之门默认设置
+Mindful Gateway is guarding your focus.	正念之门正在守护你的专注。
+NFC Collector	NFC 收集器
+NFC not supported	不支持 NFC
+Near (<1m)	很近（<1 米）
+New Usage (minutes)	新增使用（分钟）
+New category	新建分类
+Night Guardian	夜间守护
+Night Owl Lite	轻夜猫子
+No active $title. Go to Focus to add one!	没有进行中的 $title，去「专注」里加一个吧！
+No daily data	暂无每日数据
+No extensions allowed after limit	达到上限后不可延长
+No log entries yet	暂无日志
+Not found	未找到
+Notification Interception	通知拦截
+Only selected apps are allowed during this schedule.	此计划期间只允许使用选中的应用。
+Open TTS Settings	打开 TTS 设置
+Optical Size	视觉字号
+Overlay Log Viewer	浮层日志查看器
+Phase 1: Security Puzzle	第 1 阶段：安全拼图
+Phase 2: Verification	第 2 阶段：验证
+Phase 3: Processing	第 3 阶段：处理中
+Productivity is a marathon, not a sprint.	效率是马拉松，不是短跑。
+Profile Polisher	资料打磨者
+QR Collector	二维码收集器
+Ready to crush your goals?	准备好达成目标了吗？
+Ready to make some progress?	准备好往前挪一步了吗？
+Recently Opened	最近打开
+Recorded Websites	已记录的网站
+Reels per day	每天短视频数
+Refresh	刷新
+Refresh Period	刷新周期
+Remember your homework or tasks!	别忘了作业和任务！
+Remove from Zenith	从 Zenith 移除
+Report a Bug	反馈问题
+Save selection	保存选择
+Selected color	已选颜色
+Share Your Profile	分享你的资料
+Shielded Apps	已加护盾的应用
+Shields: $tierLabel	护盾：$tierLabel
+Show Reminders	显示提醒
+Slide the tiles to solve the puzzle	滑动方块完成拼图
+Sound Source	声音来源
+Start Time	开始时间
+Starts in	距离开始
+Stay Focused	保持专注
+Stay focused, stay mindful.	保持专注，保持正念。
+Still tracked in stats, but skips schedules, shields, and goals.	仍计入统计，但跳过计划、护盾和目标。
+Streak Keeper	连续守护者
+Streak Roller	连续滚动者
+Strict Mode	严格模式
+Switched once	已切换一次
+System Overlay	系统浮层
+TTS Engine	TTS 引擎
+Tag already registered	标签已注册
+Take 3 deep breaths...	深呼吸 3 次…
+Test Alarm	测试闹钟
+This app is blocked by your schedule.	此应用被你的计划拦截了。
+This month	本月
+Time Saver	省时达人

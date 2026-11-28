@@ -42,8 +42,8 @@ jobs:
                   --json tagName,isPrerelease,createdAt \
                   --jq '[.[]|select(.isPrerelease==false)]|sort_by(.createdAt)|reverse|.[0].tagName')
           fi
-          gh release list --repo "$GITHUB_REPOSITORY" --limit 100 \
-            --json tagName,body > /tmp/rel.json
+          gh api "repos/$GITHUB_REPOSITORY/releases?per_page=100" \
+            --jq '[.[] | {tagName: .tag_name, body: (.body // "")}]' > /tmp/rel.json
           MAXN=$(jq -r --arg t "$TAG" \
             '[.[]|select(.tagName|startswith($t+"-zh."))|.tagName|split("-zh.")[1]|tonumber]|max // 0' /tmp/rel.json)
           SAME=$(jq -r --arg t "$TAG" --arg s "$SHORT" \

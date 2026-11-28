@@ -1,0 +1,5 @@
+build/
+upstream/
+i18n/*.jks
+local.properties
+*.log

@@ -1,109 +1,159 @@
 name: zh-build
 
-# 每次官方发新版，把 i18n 词典重新套用到新源码上，编出中文 APK。
-# 从不 merge 上游改动 —— 无冲突可维护。
+# 官方发新版 -> 套词典 -> 编译 -> 自签 -> 发 release
+# 词典有更新但官方没发版时，也会自动重出 -zh.2 / -zh.3（靠词典指纹判断）
 on:
   schedule:
-    - cron: '0 19 * * *'   # UTC 19:00 = 北京时间 03:00
+    - cron: '0 19 * * *'        # UTC 19:00 = 北京 03:00
   workflow_dispatch:
     inputs:
       tag:
-        description: '指定官方 tag（留空=自动取最新非预发布版）'
+        description: '指定官方 tag（留空=取最新非预发布版）'
         required: false
+      force:
+        description: '词典没变也强制重出'
+        type: boolean
+        default: false
 
 permissions:
   contents: write
 
+env:
+  UPSTREAM: 1372Slash/Zenith
+  GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
 jobs:
   build:
     runs-on: ubuntu-latest
-    env:
-      UPSTREAM: 1372Slash/Zenith
-      MY_REPO: ${{ github.repository }}
     steps:
-      - name: 取最新官方 release
-        id: up
+      # ---------- 1. 决策：出不出、出第几号 ----------
+      - uses: actions/checkout@v4
+        with:
+          path: self
+
+      - name: 规划版本
+        id: plan
         run: |
+          set -euo pipefail
+          SHORT=$(sha256sum self/i18n/dict.tsv | cut -c1-8)
           TAG="${{ github.event.inputs.tag }}"
           if [ -z "$TAG" ]; then
-            TAG=$(curl -s "https://api.github.com/repos/$UPSTREAM/releases" \
-              | jq -r '[.[] | select(.prerelease==false)][0].tag_name')
+            TAG=$(gh release list --repo "$UPSTREAM" --limit 30 \
+                  --json tagName,isPrerelease,createdAt \
+                  --jq '[.[]|select(.isPrerelease==false)]|sort_by(.createdAt)|reverse|.[0].tagName')
           fi
-          echo "tag=$TAG" >> $GITHUB_OUTPUT
-          echo "官方版本: $TAG"
-          if curl -s "https://api.github.com/repos/${{ github.repository }}/releases/tags/${TAG}-zh.1" | jq -e .id >/dev/null 2>&1; then
-            echo "已构建过 $TAG，跳过"
-            echo "skip=1" >> $GITHUB_OUTPUT
-          fi
+          gh release list --repo "$GITHUB_REPOSITORY" --limit 100 \
+            --json tagName,body > /tmp/rel.json
+          MAXN=$(jq -r --arg t "$TAG" \
+            '[.[]|select(.tagName|startswith($t+"-zh."))|.tagName|split("-zh.")[1]|tonumber]|max // 0' /tmp/rel.json)
+          SAME=$(jq -r --arg t "$TAG" --arg s "$SHORT" \
+            '[.[]|select(.tagName|startswith($t+"-zh."))|select((.body//"")|contains("词典指纹: "+$s))]|length' /tmp/rel.json)
+          SKIP=0
+          if [ "$SAME" -gt 0 ] && [ "${{ github.event.inputs.force }}" != "true" ]; then SKIP=1; fi
+          N=$((MAXN + 1))
+          echo "官方 tag      : $TAG"
+          echo "词典指纹      : $SHORT"
+          echo "已发布到      : -zh.$MAXN"
+          echo "指纹是否命中  : $SAME（>0 且非强制 => 跳过）"
+          echo "本次将发布    : $TAG-zh.$N"
+          {
+            echo "tag=$TAG"
+            echo "short=$SHORT"
+            echo "skip=$SKIP"
+            echo "n=$N"
+          } >> "$GITHUB_OUTPUT"
 
+      # ---------- 2. 取官方源码 ----------
       - uses: actions/checkout@v4
-        if: steps.up.outputs.skip != '1'
+        if: steps.plan.outputs.skip == '0'
         with:
           repository: ${{ env.UPSTREAM }}
-          ref: ${{ steps.up.outputs.tag }}
+          ref: ${{ steps.plan.outputs.tag }}
           path: src
 
-      - uses: actions/checkout@v4
-        if: steps.up.outputs.skip != '1'
-        with:
-          path: i18n-repo
-
       - uses: actions/setup-java@v4
-        if: steps.up.outputs.skip != '1'
+        if: steps.plan.outputs.skip == '0'
         with:
           distribution: temurin
           java-version: '21'
 
-      - name: 套用词典生成中文源码
-        if: steps.up.outputs.skip != '1'
+      - name: 套词典生成中文源码
+        if: steps.plan.outputs.skip == '0'
         run: |
-          cd i18n-repo
-          python3 i18n/apply.py apply --repo ../src --dict i18n/dict.tsv --dest ../zh --reponame Zenith
-          python3 i18n/apply.py pending --repo ../src --dict i18n/dict.tsv --out pending.txt
-          cat pending.txt | head -1
+          set -euo pipefail
+          python3 self/i18n/apply.py apply \
+            --repo src --dict self/i18n/dict.tsv --dest zh --owner oinanleo --reponame Zenith-zh
+          python3 self/i18n/apply.py pending \
+            --repo src --dict self/i18n/dict.tsv --out /tmp/pending.txt
+          PENDING=$(head -1 /tmp/pending.txt)
+          echo "PENDING=$PENDING" >> "$GITHUB_ENV"
+          echo "$PENDING"
 
-      - name: 改版本号（避免和官方版混淆，也让 Obtainium 认得出更新）
-        if: steps.up.outputs.skip != '1'
+      - name: 改版本号
+        if: steps.plan.outputs.skip == '0'
         run: |
+          set -euo pipefail
+          VN="${{ steps.plan.outputs.tag }}"; VN="${VN#v}"
+          N="${{ steps.plan.outputs.n }}"
           cd zh
-          VN="${{ steps.up.outputs.tag }}"
-          VN="${VN#v}"
-          sed -i "s/versionName = \"[^\"]*\"/versionName = \"${VN}-zh.1\"/" app/build.gradle.kts
-          sed -i "s/versionCode = [0-9]*/versionCode = 100${VN//./}/" app/build.gradle.kts
+          sed -i "s/versionName = \"[^\"]*\"/versionName = \"${VN}-zh.${N}\"/" app/build.gradle.kts
+          sed -i "s/versionCode = [0-9]*/versionCode = 100${VN//./}${N}/" app/build.gradle.kts
           grep -n 'versionName\|versionCode' app/build.gradle.kts | head -3
 
-      - name: 编译
-        if: steps.up.outputs.skip != '1'
+      - name: 装 Android SDK 组件
+        if: steps.plan.outputs.skip == '0'
         run: |
+          set -euo pipefail
+          SDKMANAGER=$(command -v sdkmanager || echo "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager")
+          yes | "$SDKMANAGER" --licenses > /dev/null 2>&1 || true
+          "$SDKMANAGER" --install "platforms;android-36.1" "build-tools;36.1.0" "platform-tools"
+
+      - name: 编译
+        if: steps.plan.outputs.skip == '0'
+        run: |
+          set -euo pipefail
           cd zh
+          echo "sdk.dir=$ANDROID_HOME" > local.properties
+          # runner 7G，双 JVM 会顶到头：改成单进程编译
+          sed -i 's|kotlin.daemon.jvmargs=-Xmx3g -Dfile.encoding=UTF-8|kotlin.compiler.execution.strategy=in-process\nkotlin.incremental=false|' gradle.properties
+          sed -i 's|org.gradle.workers.max=8|org.gradle.workers.max=4|' gradle.properties
+          sed -i 's|org.gradle.configuration-cache=true|org.gradle.configuration-cache=false|' gradle.properties
+          grep -E 'in-process|workers.max|configuration-cache' gradle.properties
           chmod +x gradlew
           ./gradlew :app:assembleFullRelease --no-daemon --stacktrace
 
       - name: 签名
-        if: steps.up.outputs.skip != '1'
+        if: steps.plan.outputs.skip == '0'
         env:
           KS_B64: ${{ secrets.ZH_KEYSTORE_B64 }}
           KS_PASS: ${{ secrets.ZH_KEYSTORE_PASS }}
           KS_ALIAS: ${{ secrets.ZH_KEY_ALIAS }}
         run: |
+          set -euo pipefail
           echo "$KS_B64" | base64 -d > /tmp/zh.jks
+          BT="$ANDROID_HOME/build-tools/36.1.0"
           APK=$(find zh/app/build/outputs/apk/full/release -name '*.apk' | head -1)
           echo "unsigned: $APK"
-          $ANDROID_HOME/build-tools/$(ls $ANDROID_HOME/build-tools | tail -1)/apksigner sign \
-            --ks /tmp/zh.jks --ks-pass pass:"$KS_PASS" --key-pass pass:"$KS_PASS" \
+          "$BT/apksigner" sign --ks /tmp/zh.jks \
+            --ks-pass "pass:$KS_PASS" --key-pass "pass:$KS_PASS" \
             --ks-key-alias "$KS_ALIAS" --out /tmp/zenith-zh.apk "$APK"
-          $ANDROID_HOME/build-tools/$(ls $ANDROID_HOME/build-tools | tail -1)/apksigner verify /tmp/zenith-zh.apk && echo signed-ok
+          "$BT/apksigner" verify --print-certs /tmp/zenith-zh.apk | head -2
 
       - name: 发 release
-        if: steps.up.outputs.skip != '1'
-        env:
-          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        if: steps.plan.outputs.skip == '0'
         run: |
-          TAG="${{ steps.up.outputs.tag }}-zh.1"
-          cp /tmp/zenith-zh.apk "Zenith-full-zh.apk"
+          set -euo pipefail
+          TAG="${{ steps.plan.outputs.tag }}-zh.${{ steps.plan.outputs.n }}"
+          cp /tmp/zenith-zh.apk Zenith-full-zh.apk
           sha256sum Zenith-full-zh.apk > Zenith-full-zh.apk.sha256
+          {
+            echo "基于官方 ${{ steps.plan.outputs.tag }}，仅替换界面文案。"
+            echo "词典指纹: ${{ steps.plan.outputs.short }}"
+            echo "${PENDING:-待译清单不可用}"
+            echo ""
+            echo "首次安装需先卸载官方版（签名不同）。"
+          } > notes.txt
           gh release create "$TAG" Zenith-full-zh.apk Zenith-full-zh.apk.sha256 \
-            --repo "$MY_REPO" \
-            --title "Zenith ${TAG#v} 中文版" \
-            --notes "$(head -1 i18n-repo/pending.txt)
-          基于官方 ${{ steps.up.outputs.tag }} 编译，仅替换界面文案。首次安装需卸载官方版（签名不同）。"
+            --repo "$GITHUB_REPOSITORY" \
+            --title "Zenith ${TAG} 中文版" \
+            --notes-file notes.txt

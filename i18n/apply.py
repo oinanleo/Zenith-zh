@@ -185,8 +185,9 @@ def patch_source(repo_out, d, owner=None, reponame=None):
             if needle in src:
                 src = src.replace(needle, f'"{zh}"')
         if owner and reponame:
-            src = re.sub(r'1372Slash', owner, src) if 'GitHubUpdateManager' in rel else src
-            src = re.sub(r'repos/\s*"Zenith"', f'repos/"{reponame}"', src)
+            # 应用内更新器指向我们自己的仓库，否则会把中文版“更新”回英文版
+            src = src.replace('repos/1372Slash/Zenith', f'repos/{owner}/{reponame}')
+            src = re.sub(r'1372Slash/Zenith', f'{owner}/{reponame}', src)
         if src != orig:
             open(path, 'w', encoding='utf-8').write(src)
             changed += 1

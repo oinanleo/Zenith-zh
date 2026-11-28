@@ -1,0 +1,34 @@
+# 正则规则：英文原文整串匹配 -> 中文。用于数量词这类程序生成的文案，不写进词典。
+^(\d+) days?$	\1 天
+^(\d+) nights?$	\1 晚
+^(\d+) mornings?$	\1 个早晨
+^(\d+) weekends?$	\1 个周末
+^(\d+) apps?$	\1 个应用
+^(\d+) allowed apps?$	\1 个允许的应用
+^(\d+) delayed apps?$	\1 个延迟应用
+^(\d+) excluded apps?$	\1 个已排除应用
+^(\d+) screens?$	\1 个页面
+^(\d+) domains?$	\1 个域名
+^(\d+) sessions?$	\1 次会话
+^(\d+) escapes?$	\1 次逃脱
+^(\d+) caught$	抓到 \1 次
+^(\d+) times?$	\1 次
+^(\d+) chapters?$	\1 章
+^(\d+) codes?$	\1 个密码
+^(\d+) tags?$	\1 个标签
+^(\d+) fields?$	\1 个字段
+^(\d+) variants?$	\1 个变体
+^(\d+) types?$	\1 种
+^(\d+) widgets?$	\1 个小组件
+^(\d+) alarms?$	\1 个闹钟
+^(\d+) goals?$	\1 个目标
+^(\d+) schedules?$	\1 个计划
+^(\d+) hours?$	\1 小时
+^(\d+) Hours?$	\1 小时
+^(\d+) h$	\1 小时
+^(\d+)h saved$	省下 \1 小时
+^(\d+) (min|mins|minutes?)$	\1 分钟
+^(\d+) (sec|secs|seconds?)$	\1 秒
+^(\d+) XP$	\1 XP
+^(\d+) (day|days) ago$	\1 天前
+^Every (\d+) (Minutes?|Hours?)$	每 \1 \2

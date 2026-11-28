@@ -1,0 +1,193 @@
+# 有意不译：代码片段、日志前缀、拼接碎句（翻译会破坏拼接顺序）
+\n
+=== Zenith Log: $tag ===
+MMM d, yyyy HH:mm
+^Alarm #(\d+)$
+expected ')'
+expected ']'
+scroll source
+surface scan
+        ,ZERO_BUT_SYS marks a bar showing 0 while system usage has data for that day
+ Some banking apps detect third-party accessibility services as a security measure. This is unrelated to Zenith. The same block happens with any accessibility service.
+ and turn it off.
+ because Zenith is still collecting your usage patterns. We recommend using Zenith for at least 
+ for more accurate tracking and insights.
+ no data was collected or shared during the time it was off.
+ nothing else.
+ or shows a security warning, go to 
+ so Zenith will completely ignore them. You can also enable 
+ so you can attach it to a GitHub issue. 
+ under Privacy & Data to reduce accessibility access to app-switch events only.
+%.1f %s
+' -> sb.append('
+'break' outside of a loop
+'continue' outside of a loop
+(less usage = more XP, over the limit = 0). Goals earn 
+) ?: v.prop(
+. So take it with a 
+. The accessibility service is 
+After enabling Zenith, 
+All data is 
+Apps - 
+CRASH_LOOP: suppressing relaunch after repeated crashes
+DAILY_WORKER_NO_DATA: date=$dateString isDateToday=$isDateToday no usage stats found, keeping existing rows untouched
+DAILY_WORKER_SKIP: date=$dateString already has total=$existingTotalVal, skipping
+DAILY_WORKER_START: isBackup=$isBackup isDateToday=$isDateToday date=$dateString
+DATA_INCONSISTENCY: shields=$shieldCount but daily_usage=0 - stats data is MISSING!
+DATA_OBSERVER: BOTH recentUsage AND globalUsage are EMPTY!
+DATA_OBSERVER: userPrefsFlow emitted
+DB_CLOSED: database instance closed (callers must rebind or restart)
+DB_REBOUND: repository DAO handles re-pointed at a fresh instance
+DB_REBUILT: Previous data may be lost after destructive rebuild
+EARLY RETURN: pkg mismatch (actual=$actualPkg, current=$currentApp)
+FALLBACK_FULL_SKIP: reason=already_running
+HIST_CHUNK_APP: offset=$chunkOffset filled=$filled/7 isWebsite=$isWebsite
+HIST_CHUNK_GLOBAL: offset=$chunkOffset filled=$filled/7 withDb=$withDb
+HIST_CHUNK_SNAPSHOT: offset=$chunkOffset filled=$filled/7
+HOME_VM_CLEARED: HomeViewModel being destroyed - viewModelScope will cancel all coroutines
+HOME_VM_INIT: HomeViewModel created
+If a banking app 
+Legend: <date>:t=<shown bar total>,db=<database TOTAL or ->,sys=<system TOTAL or ->
+MMM d, HH:mm
+MMM dd, yyyy
+Non-bypass: $currentApp -> checking blocking
+Nothing is sent automatically. Reports are only shared when you tap 
+OPS_SAVE_DONE: pkg=$packageName type=$type - insertShield called, cache will update via Flow
+REFRESH[$refreshId]: allHistory EMPTY, falling back to direct Room query
+REFRESH[$refreshId]: globalHistory EMPTY, falling back to direct Room query
+REFRESH_CANCELLED[$refreshId]: scopeActive=$scopeActive jobActive=$jobActive
+SAFE_MODE: booting without user data; workers and monitoring stay off
+SAFE_MODE: enabled=$enabled (restart required)
+SAFE_MODE: monitor service start skipped
+SAFE_MODE: using in-memory database (user data not loaded)
+Shields earn XP for staying under the limit 
+Starts Zenith without loading your data. Recommended when the 
+The data for the selected day is taken directly from the usage system and may 
+This creates a 
+This preset reduces background checking frequency to save battery. 
+Today's data may be 
+Unlike Lockdown, this works at the Android level: Android asks you 
+What it never does: 
+Why does this help? 
+XP for reaching the target, plus a bonus for going over. 
+XP is awarded once per day. Each level needs more XP 
+You can safely 
+Zenith cannot block a factory reset or a change made in Android 
+Zenith is safe. 
+Zenith keeps everything on your device. 
+Zenith tamper protection is active. Removing it allows Zenith to be uninstalled 
+\u201C$onlyTypeName\u201D is your only enabled type, 
+and switch off the device administrator there. Zenith will notice, 
+expected '(' after function name
+expected ')' after arguments
+expected 'fn'
+expected 'for'
+expected 'if'
+expected 'in'
+expected 'return'
+expected 'while'
+expected function name
+expected loop variable name
+expected parameter name
+expected property name after '.'
+like a lost tag, a missing code, or a failing sensor. 
+that can make Pause Point too hard if something unexpected happens, 
+to deactivate Zenith before it can be uninstalled, and Zenith warns 
+you here if those rights are removed. Your PIN is required to turn 
+Enable resetCarryover() when pulling to refresh on dashboard
+GS Flex
+HEALTH_CHECK: shields=$shieldCount daily=$dailyCount hourly=$hourlyCount website=$websiteCount schedules=$scheduleCount
+WARNING: shields exist but hourly_usage is EMPTY (0) - hourly stats may be lost!
+SAVE_DONE: pkg=$packageName type=$type - insertShield called, cache will update via Flow
+TABLE_COUNTS: $countMsg
+Thread  : $threadName
+VISIBLE_WEEK: offset=$chunkOffset
+VISIBLE_WEEK_SKIP: offset=$chunkOffset reason=history_empty
+config $summary
+config enabled=
+sheet on: $reason
+surface off: $previous ($reason)
+surface on: $pkg ($reason)
+surface tab off: $pkg
+surface tab off: $pkg (scan)
+surface tab on: $pkg
+window break: $windowKey
+blocked $urlIdentifier ($reason)
+checkAccessibilityEvent pkg=$pkg isKnownBrowser=$isKnown browserSupported=$browserSupported
+checkAndHide SKIP (not showing): $newPackage
+checkAndHide SKIP (same pkg): $newPackage
+checkAndHide SKIP (sys/keyboard): $newPackage
+checkAndHide SKIP (transient window): $newPackage
+checkAndHide: $target -> $newPackage
+extractFromWindowStateChange eventText=$eventText (redacted if long)
+extractFromWindowStateChange foundUrl=$result
+extractFromWindowStateChange noUrlFound
+extractFromWindowStateChange pkg=$packageName isKnownBrowser=$isKnown browserSupported=$browserSupported
+handleCloseApp: $targetPackageName
+hideOverlay SKIP (already hidden)
+hideOverlay: $hiddenPkg
+showOverlay SUCCESS: $packageName
+showOverlay: $packageName (shield=$shield)
+start request action=$action fromForeground=$fromForeground running=$serviceInstanceRunning
+startForeground() failed on all attempts; stopping service
+updateOverlayContent: $packageName
+appString() expects a resource name string
+bad binary operator
+bad logical operator
+bad unary operator
+child() needs an index
+division by zero
+modulo by zero
+range too large
+range too large (max $MAX_RANGE)
+range() expects 1 or 2 arguments
+call depth exceeded ($maxDepth)
+unexpected '!'
+unexpected ':'
+unexpected character '$c'
+unknown function '$name'
+unknown node method '$name'
+unknown node property '$name'
+unknown selector '$key'
+unterminated string
+undefined variable '$name'
+matchesRegex() pattern too long (max $MAX_REGEX_LENGTH characters)
+matchesRegex() unknown flag '$flag'
+script visited too many nodes ($maxNodes)
+subtreeText() $label exceeds maximum $hardMax
+subtreeText() $label must be non-negative
+subtreeText() requires $label
+yyyy-MM-dd HH:mm:ss
+\n... (truncated)
+reset flag
+Reset flag and show statistic experience choice
+Reset flag and show update preference choice
+Not selected \u2014 tap to choose
+Stale detection: $lastForegroundApp -> $realPkg
+Test Notification âœ…
+settings_category/Data Management
+and its shields changed without your PIN.
+and you can turn protection off and pick a new PIN.
+crash keeps coming back; your saved data is not modified.
+diagnostic ZIP on your device
+disable it before opening any mobile banking app
+it does not read screen content, keystrokes, or browsing history through this permission.
+never leaves it
+only used to detect which app is currently open
+protection off.
+re-enable Zenith afterwards
+settings, it can only warn you afterwards.
+than the last.
+without polling.
+booted in Safe Mode from here.
+Wrong tag ($normalized), use one of your registered tags
+Wrong tag ($wrongTagId), use one of your registered tags
+Zenith v1.6.0
+Zenith v1.6.3
+Zenith v1.6.3.1
+Zenith v1.6.4 - Gleam Update
+limit reached
+private app
+script viewer gone
+surface entry
+surface tab

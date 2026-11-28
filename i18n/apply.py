@@ -122,12 +122,33 @@ def protected_literals(src):
     return out
 
 
+def load_skip(path):
+    if not os.path.exists(path):
+        return set()
+    return {l.rstrip('\n') for l in open(path, encoding='utf-8')
+            if l.strip() and not (l.startswith('#') and '\t' not in l and len(l.strip()) < 80)}
+
+
+def load_rules(path):
+    """数量词这类程序生成的文案走规则，不占词典。"""
+    out = []
+    if not os.path.exists(path):
+        return out
+    for line in open(path, encoding='utf-8'):
+        if not line.strip() or (line.startswith('#') and '\t' not in line):
+            continue
+        parts = line.rstrip('\n').split('\t')
+        if len(parts) >= 2 and parts[1].strip():
+            out.append((re.compile(parts[0]), parts[1]))
+    return out
+
+
 def load_dict(path):
     d = {}
     if not os.path.exists(path):
         return d
     for line in open(path, encoding='utf-8'):
-        if not line.strip() or line.startswith('#'):
+        if not line.strip() or (line.startswith('#') and '\t' not in line):
             continue
         parts = line.rstrip('\n').split('\t')
         if len(parts) < 2:
@@ -156,7 +177,16 @@ def cmd_extract(args):
 def cmd_pending(args):
     seen = extract(args.repo)
     d = load_dict(args.dict)
-    missing = [k for k in seen if k not in d]
+    rules = load_rules(args.rules)
+
+    skip = load_skip(args.skip)
+
+    def covered(k):
+        if k in d or k in skip:
+            return True
+        return any(rx.match(k) for rx, _ in rules)
+
+    missing = [k for k in seen if not covered(k)]
     missing.sort(key=lambda k: (-seen[k]['n'], k))
     with open(args.out, 'w', encoding='utf-8') as f:
         f.write(f'# 待译 {len(missing)} 条（本版没翻到，会显示英文）\n')
@@ -165,7 +195,7 @@ def cmd_pending(args):
     print(f'已译 {len(seen) - len(missing)}/{len(seen)}，待译 {len(missing)} -> {args.out}')
 
 
-def patch_source(repo_out, d, owner=None, reponame=None):
+def patch_source(repo_out, d, owner=None, reponame=None, rules=None):
     changed = 0
     skipped = set()
     for path in iter_kt(repo_out):
@@ -173,6 +203,19 @@ def patch_source(repo_out, d, owner=None, reponame=None):
         orig = src
         rel = os.path.relpath(path, repo_out)
         protect = protected_literals(src)
+        if rules:
+            extra = {}
+            for m in KT_LITERAL.finditer(src):
+                lit = m.group(1)
+                if lit in d or not is_candidate(lit):
+                    continue
+                for rx, tpl in rules:
+                    mm = rx.match(lit)
+                    if mm:
+                        extra[lit] = (mm.expand(tpl), '')
+                        break
+            for k, v in extra.items():
+                d.setdefault(k, v)
         for en, (zh, scope) in sorted(d.items(), key=lambda kv: -len(kv[0])):
             force = '\x00force' in scope
             scope = scope.replace('\x00force', '')
@@ -220,10 +263,11 @@ def write_strings_xml(repo_out, d):
 
 def cmd_apply(args):
     d = load_dict(args.dict)
+    rules = load_rules(args.rules)
     if os.path.exists(args.dest):
         shutil.rmtree(args.dest)
     shutil.copytree(args.repo, args.dest, ignore=shutil.ignore_patterns('.git', 'build', '.gradle'))
-    n = patch_source(args.dest, d, args.owner, args.reponame)
+    n = patch_source(args.dest, d, args.owner, args.reponame, rules)
     s = write_strings_xml(args.dest, d)
     print(f'改了 {n} 个 Kotlin 文件，strings.xml 译了 {s} 条，输出 -> {args.dest}')
 
@@ -233,6 +277,8 @@ def main():
     ap.add_argument('cmd', choices=['extract', 'pending', 'apply'])
     ap.add_argument('--repo', default='upstream')
     ap.add_argument('--dict', default='i18n/dict.tsv')
+    ap.add_argument('--rules', default='i18n/rules.tsv')
+    ap.add_argument('--skip', default='i18n/skip.txt')
     ap.add_argument('--out', default='i18n/strings_en.tsv')
     ap.add_argument('--dest', default='build/zh')
     ap.add_argument('--owner')

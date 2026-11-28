@@ -279,3 +279,1897 @@ Test Alarm	测试闹钟
 This app is blocked by your schedule.	此应用被你的计划拦截了。
 This month	本月
 Time Saver	省时达人
+Total Usage Pill	总使用时长胶囊
+Trigger Apps	触发应用
+Turn Off Protection	关闭保护
+Uses goal apps automatically	自动使用目标应用
+Weekly Insight	每周洞察
+Whitelisted Apps	白名单应用
+$cap / day	每天 $cap
+$customCaps custom	$customCaps 个自定义上限
+$customCount custom	$customCount 个自定义
+$installCount apps	$installCount 个应用
+$mins minutes	$mins 分钟
+$privateCount private · $usageOnlyCount hidden	$privateCount 个隐私 · $usageOnlyCount 个隐藏
+$shieldedCount apps send you back to your previous app	$shieldedCount 个应用会把你送回上一个应用
+$taggedCount/$totalCount categorized	已分类 $taggedCount/$totalCount
+$todayCount / $limit	$todayCount / $limit
+$triggerCount apps arm the shield	$triggerCount 个应用会启用护盾
+$uncategorizedCount apps still need a category	还有 $uncategorizedCount 个应用没有分类
+$used reels today	今天已刷 $used 条
+$usedToday reels today	今天已刷 $usedToday 条
+$variantCount saved codes	$variantCount 个已保存密码
+$variantCount saved tags	$variantCount 个已保存标签
+$variantCount sub tasks • picked randomly	$variantCount 个子任务 · 随机抽取
+$websiteCount sites	$websiteCount 个网站
+$whitelistCount apps may open shielded apps	$whitelistCount 个应用可以打开带护盾的应用
+1 app arms the shield	1 个应用会启用护盾
+1 app may open shielded apps	1 个应用可以打开带护盾的应用
+1 app sends you back to your previous app	1 个应用会把你送回上一个应用
+1 charge every $label	每 $label 充能 1 次
+1 saved code	1 个已保存密码
+1 saved tag	1 个已保存标签
+1 sub task • picked randomly	1 个子任务 · 随机抽取
+4-8 digits	4–8 位数字
+A few minutes left, moderate checking	还剩几分钟，适度检查
+About	关于
+Active app	当前应用
+Active apps	当前应用
+Add one more type as a backup plan before leaving.	离开前再加一种备用方式吧。
+Adjust custom palette color	调整自定义色板颜色
+Adjust sheet transparency	调整面板透明度
+Administrator rights were revoked	管理员权限已被撤销
+Adult & Dating	成人内容与交友
+Advanced Repair Mode	高级修复模式
+All apps tracked normally	所有应用正常记录
+All data looks good!	数据一切正常！
+All release versions and updates	所有版本与更新
+Allow Zenith to pause distracting notifications during active schedules or focus sessions.	允许 Zenith 在计划或专注会话期间暂停干扰性通知。
+Allow display over other apps to test	允许在其他应用上层显示以便测试
+Allowed apps are still tracked in your stats.	允许的应用仍会计入统计。
+Almost done, keep a close eye	快完成了，盯紧一点
+Analysing database history...	正在分析数据库历史…
+Android Cloud Backup	Android 云备份
+Android asks you to deactivate Zenith before it can be uninstalled.	卸载前 Android 会要求你先停用 Zenith。
+App List	应用列表
+App lists	应用列表
+Apply system wallpaper colors (Android 12+)	套用系统壁纸取色（Android 12+）
+Apps & Websites	应用与网站
+Apps today	今日应用
+Audio Focus Intercept	音频焦点拦截
+Auto Backup	自动备份
+Auto Backup Configuration	自动备份设置
+Auto Track Websites	自动记录网站
+Auto-pause music when apps are blocked	应用被拦截时自动暂停音乐
+Automatically block known adult content websites	自动拦截已知成人内容网站
+Automatically pause media when an overlay appears	浮层出现时自动暂停媒体
+Backup & Restore	备份与恢复
+Backup Interval	备份间隔
+Backup Location	备份位置
+Backup Now	立即备份
+Backup started...	已开始备份…
+Backup successful!	备份成功！
+Backup, Restore, and Usage Sync	备份、恢复与使用同步
+Base Glow Scale	底部光晕比例
+Battery Usage Reset	电池用量重置
+Bedtime Guard	就寝守护
+Blacklist: only the apps you pick can be blocked	黑名单：只拦截你选中的应用
+Block Adult Websites	拦截成人网站
+Block explicit adult content and dating	拦截露骨成人内容与交友网站
+Block live streaming platforms	拦截直播平台
+Block online gambling and betting	拦截在线赌博与投注
+Block short-form video feeds	拦截短视频信息流
+Blocked Keywords & Patterns	已拦截的关键词与规则
+Break reminders are active	休息提醒已开启
+Breathe before you scroll impulsively	冲动刷屏前，先深呼吸
+Breathing Rounds	呼吸练习
+Breathe before you scroll impulsively	冲动刷屏前，先深呼吸
+Bypass Restrictions: still tracked, but skips schedules, shields, and goals.	绕过限制：仍会计入统计，但跳过计划、护盾和目标。
+Camera access was denied. Enable it in system Settings to scan QR codes.	相机权限被拒绝。请在系统设置中开启后再扫描二维码。
+Cannot change days during lockdown	锁定期间无法修改日期
+Change PIN	修改密码
+Change themes, fonts, and colors	更换主题、字体和颜色
+Check Interval	检查间隔
+Check for Update	检查更新
+Checking for update...	正在检查更新…
+Choose overlay base color palette	选择浮层基础色板
+Choose what Zenith shows while monitoring is active	选择监测时 Zenith 显示的内容
+Choose which apps Zenith is allowed to interrupt	选择允许 Zenith 打断的应用
+Clear chapter progress, badges and the guide version	清除章节进度、徽章和引导版本
+Code saved!	密码已保存！
+Color Theme	配色主题
+Configure and trigger a test alarm overlay.	配置并触发一次测试闹钟浮层。
+Configure your wind-down schedule	设置你的放松计划
+Confirm PIN	确认密码
+Content control: with Store Notification Contents off, titles and body text are never saved. Turning it off also scrubs title/body text already stored locally.	内容控制：关闭「存储通知内容」后，标题和正文不会再被保存；关闭时也会清除本地已存的标题和正文。
+Copy Name	复制名称
+Copy from Current Preset	从当前预设复制
+Could not open Android settings	无法打开系统设置
+Counting short-video reels	正在统计短视频
+Crash & Safety	崩溃与安全
+Created by $name	由 $name 制作
+Current Database Value	当前数据库值
+Current Streak	当前连续天数
+Custom Keywords	自定义关键词
+Custom Tuning	自定义调参
+Custom profile lets you tune every parameter manually	自定义档位可以手动调整每个参数
+Customize Appearance	自定义外观
+Customize bottom sheet colors, opacity, and sizing	自定义底部面板的颜色、透明度和尺寸
+Data Refresh	数据刷新
+Database & Data	数据库与数据
+Database Editor	数据库编辑器
+Database Source Indicator	数据库来源标记
+Day Resets At	每日重置时间
+Day resets at midnight (default)	每天零点重置（默认）
+Debug Alarm Overlay	调试闹钟浮层
+Default Categories	默认分类
+Default Interval	默认间隔
+Default value	默认值
+Delay Duration	延迟时长
+Design System Presets	设计系统预设
+Detect app launches instantly for peak performance	即时检测应用启动，性能最优
+Developer mode enabled!	已开启开发者模式！
+Diagnostic ZIP Saved	诊断包已保存
+Disable Lockdown	关闭锁定
+Disable Tracking at Unused Hours	闲置时段停止记录
+Dynamic Color	动态取色
+Early Kick	提前提醒
+Early Kick Feature	提前提醒功能
+Earn your unlock with quick tasks	完成小任务来解锁
+Edit App Screen Time	编辑应用屏幕时间
+Edit App Streak	编辑应用连续天数
+Editing is restricted during lockdown hours	锁定时段内禁止编辑
+Emergency Recharge	紧急充能
+Emergency Recharge Time	紧急充能时间
+Enable Tamper Protection	开启防篡改保护
+Enable a modern navigation experience	启用新版导航体验
+Adjust the default base size scale for the hero ambient glow	调整主页光晕的默认基准尺寸
+Apps scrolled · $dateLabel	刷过的应用 · $dateLabel
+Apps that already have a shield, a goal, or a BLOCK schedule keep working after you switch.	已有护盾、目标或「拦截」计划的应用，切换后照常生效。
+Bootstrap without loading user data; useful when the app keeps crashing	不加载用户数据直接启动，适合应用反复崩溃时使用
+Bounce back to home when a shielded app is opened from a trigger app	从触发应用打开带护盾的应用时，直接退回主页
+Briefly show your total screen time every 5 minutes in a corner HUD	每 5 分钟在角落 HUD 短暂显示总屏幕时间
+Built-in suggestions for common apps — or create your own categories	内置常用应用建议，也可以自己新建分类
+Celebrate achievements like focus streaks and usage milestones	为专注连续天数、使用里程碑等成就庆祝
+Content A, Pause Point	内容 A，暂停点
+Content B, Shield	内容 B，护盾
+Count short videos watched across apps, then press back when the daily limit is reached	跨应用统计已看的短视频，达到每日上限后按返回键即可
+Crashes 5 seconds after you leave the app; verifies the background notification fallback	离开应用 5 秒后崩溃，用于验证后台通知兜底
+Currently disabled · turn on to count Reels and Shorts	当前已停用 · 开启后统计短视频
+Customize GS Flex Variations	自定义 GS Flex 变体
+Database Editor, Logs, Testing, and more	数据库编辑器、日志、测试等
+Database snapshot (row counts, latest date and schema version).	数据库快照（行数、最新日期、schema 版本）。
+Default behavior for every mindful pause	每个正念暂停的默认行为
+Default uses, emergency, and pause behavior for every gateway shield	每个正念之门护盾的默认次数、紧急使用与暂停行为
+Demo variable axes with Google Sans Flex	用 Google Sans Flex 演示可变轴
+Detects app launches in real time. Standard mode reads window titles and active browser URLs; Limited mode requests app-switch events only.	实时检测应用启动。标准模式读取窗口标题和当前浏览器网址；精简模式只监听应用切换事件。
+Device model and Android version (no name or personal data).	设备型号与 Android 版本（不含姓名等个人信息）。
+Disabling Incentive Lock...	正在关闭激励锁…
+Drag any slider then tap Apply to save	拖动任意滑块后点「应用」保存
+During lockdown hours, adding, editing, or deleting shields, goals, and schedules is blocked to help you stay focused.	锁定时段内无法新增、编辑或删除护盾、目标和计划，帮助你保持专注。
+Each app can be capped below this limit. The stricter limit is the one enforced.	每个应用的上限可以设得更低，实际以更严格的限制为准。
+Eject you from an app 5 minutes before its time limit expires, as an advance warning	在应用时长上限前 5 分钟把你弹出，作为提前预警
+Enabled (no task types selected)	已启用（未选择任务类型）
+Enter your PIN	输入密码
+Enter your PIN to continue.	输入密码以继续。
+Entry Control	入口控制
+Everything is blocked by default. The apps you allow skip schedules, shields, goals, Pomodoro, and Bedtime, so you only list the apps you need during the day.	默认全部拦截，你允许的应用会跳过计划、护盾、番茄钟和就寝限制，所以只列出你白天要用的应用即可。
+Everything stays on your device. Here is what Zenith can access and where your data lives.	所有数据都留在你的设备上。这里说明 Zenith 能访问什么、数据存在哪里。
+Example App	示例应用
+Exclude Notifications	排除通知
+Excluded Notification Apps	已排除的通知应用
+Excluded from usage totals, history, and streaks. Still monitored; no data is deleted.	不计入使用总时长、历史和连续天数。仍在监测，数据不会被删除。
+Exercise name (optional)	练习名称（可选）
+Existing App Breakdown	现有应用分布
+Export ZIP	导出 ZIP
+Export failed. Please try again.	导出失败，请重试。
+Eye Care (20-20-20)	护眼（20-20-20）
+Failed to fetch changelog	获取更新日志失败
+Failed to fetch latest release	获取最新版本失败
+Far (>10m)	很远（>10 米）
+Far (>5m)	较远（>5 米）
+Feature will be disabled in $timeStr (around $targetTimeStr)	功能将在 $timeStr 后关闭（约 $targetTimeStr）
+Fetching system usage events...	正在获取系统使用记录…
+Fine-tune Axes per Level	逐级微调可变轴
+Fine-tune font weight and variations	微调字重和变体
+Fine-tune monitoring frequency for each scenario	为每种场景微调监测频率
+Font Style	字体样式
+Freeze shield edits on a schedule	按计划冻结护盾编辑
+Fuel our mission with a tip on Ko-fi	在 Ko-fi 赞助我们的工作
+Full Screen	全屏
+Full-screen nudge when goals are met	达成目标时全屏提醒
+GNU General Public Licence v3.0	GNU 通用公共许可证 v3.0
+Gambling & Casino	赌博与赌场
+Give it a name (like push-ups) or leave it plain	给它起个名字（比如俯卧撑），也可以留空
+Glow Motion Effect	光晕动效
+Goal Shield	目标护盾
+Grant camera access to scan QR codes.	授予相机权限以扫描二维码。
+Grid Size	网格尺寸
+Guard each app open with a Pause Point task	每次打开应用都要过一个暂停点任务
+HUD Appearance	HUD 外观
+Header Info Button	顶部信息按钮
+Headline Treatment	标题样式
+Hero Ambient Glow	主页环境光晕
+Hidden exclusions remove an app from screen-time totals, history, and streaks without deleting data or stopping monitoring.	隐藏后只是不计入屏幕时间总时长、历史和连续天数，不会删除数据，也不会停止监测。
+Hidden: still monitored, but excluded from usage totals, history, and streaks.	隐藏：仍在监测，但不计入使用总时长、历史和连续天数。
+Hide details	隐藏详情
+Hold a tag near your phone or add its ID manually.	把标签靠近手机，或手动输入它的 ID。
+Hold an NFC tag near your phone to register it.	把 NFC 标签靠近手机即可注册。
+Hold steady...	保持不动…
+Hours left, barely needs checking	还剩几小时，几乎不用检查
+How Zenith handles access, storage, and backups	Zenith 如何处理权限、存储与备份
+How long the break overlay stays	休息浮层停留多久
+How long until a break reminder	距离下次休息提醒还有多久
+How often it checks while the overlay is visible	浮层可见时多久检查一次
+How often to check during power saving	省电模式下多久检查一次
+How often to check when screen is off	息屏时多久检查一次
+I understand this ZIP is saved on my device and I will attach it to a GitHub issue myself.	我知道这个 ZIP 保存在本机，我会自己上传到 GitHub issue。
+If access is revoked, instant app-launch detection, browser tracking, and the back-key shortcut stop. With Usage Stats access, Zenith falls back to polling, so shields may arrive with a delay.	权限被撤销后，即时应用检测、浏览器记录和返回键快捷键都会失效。有「使用情况访问」权限时，Zenith 会退回到轮询，护盾可能稍有延迟。
+If disabled, notification pausing and post-focus restoration stop. Mindful messages and app shields are unaffected.	关闭后，通知暂停和专注结束后恢复都不再生效，正念提示和应用护盾不受影响。
+If something goes wrong	万一出问题
+In short: Private & Hidden Apps control privacy and stats; Blocking Mode and Bypass Restrictions control blocking.	简单说：「隐私与隐藏应用」管隐私和统计，「拦截模式」和「绕过限制」管拦截。
+Incentive Lock	激励锁
+Incomplete database record	数据库记录不完整
+Incorrect PIN	密码错误
+Instant Detection	即时检测
+Interface Overlays	界面浮层
+Interrupt every restricted app with a mindful pause, even without a specific shield	对每个受限应用都插入正念暂停，即使没有单独的护盾
+Invalid backup file	备份文件无效
+Keyword already added.	关键词已添加。
+Language not supported	不支持该语言
+Last Backup	上次备份
+Layout & Navigation	布局与导航
+Leave anyway	仍然离开
+Let hero ambient glow float gently while the home hero card is visible	主页卡片显示时让光晕轻轻浮动
+Lever Count	拉杆数量
+Listen for NFC tags on this screen	在此页面监听 NFC 标签
+Live Streams	直播
+Load data from a previous backup file	从之前的备份文件恢复数据
+Local Backups	本地备份
+Local database: your usage history and notification logs live only in Zenith's local database on this device.	本地数据库：使用历史和通知记录只存在于本机的 Zenith 数据库中。
+Lock down distractions and take puzzle-guided breaks	锁定干扰，用拼图引导自己休息
+Lockdown Hours	锁定时段
+Lockdown ends in	锁定结束还剩
+Lockdown starts in	锁定开始还剩
+Long session ahead, no rush to check	后面还有很长时间，不必急着检查
+Long-Term Heatmap	长期热力图
+Love Zenith? Give us a star on GitHub!	喜欢 Zenith？在 GitHub 上给我们点个星！
+Make as Requirement	设为必要条件
+Manage Carryover	管理结余
+Manual Backup	手动备份
+Manually override current streak for any shielded app	手动改写任意护盾应用的当前连续天数
+Today's Usage	今日使用
+$startStr - $endStr	$startStr – $endStr
+$totalAppsCount apps · $totalWebsitesCount websites today	今天 $totalAppsCount 个应用 · $totalWebsitesCount 个网站
+About You	关于你
+Add, remove or reorder the shortcuts below	在下文添加、删除或调整快捷方式顺序
+App Activity Diversity	应用活跃多样性
+App Usage	应用使用
+App vs Web Ratio	应用与网站比例
+Apps in this category	此分类中的应用
+Apps used	使用过的应用
+Average / app	平均 / 应用
+Average App Focus Span	应用平均专注时长
+Body (Optimized)	正文（优化）
+Body Large	正文大字
+Categories help you organize and track your screen time by app purpose.	分类可以按应用用途帮你整理和追踪屏幕时间。
+Categories include built-in suggestions for common apps. Open an app to change its category at any time.	分类内置了常用应用建议。随时打开应用即可修改它的分类。
+Change the goal shown on your dashboard	更换仪表盘上显示的目标
+Close editor	关闭编辑器
+Continue using apps to discover your peak usage hour.	继续使用应用，以发现你的使用高峰时段。
+Continue using the device to determine your chronotype profile.	继续使用设备，以确定你的作息类型。
+Custom Editorial Treatment	自定义编排样式
+Daily Average	日均
+Daily Chronotype	每日作息类型
+Daily Screen Time	每日屏幕时间
+Display (Impact)	展示（冲击力）
+Display Large	展示大字
+Distraction Heavy	易分心
+Dynamic Typescale	动态字阶
+Edit Quick Actions	编辑快捷操作
+Equal to 7d avg	与 7 日均值持平
+Estimated time: $resumeTimeStr	预计时间：$resumeTimeStr
+Every quick action is already on the row.	快捷操作已全部在这一行了。
+Focus Efficiency	专注效率
+Goal Apps	目标应用
+Goal Consistency	目标达成度
+Goal achieved! Keep it up.	目标达成！继续保持。
+Google Sans Flex	Google Sans Flex
+Got it	知道了
+Headline (Expressive)	标题（表现力）
+Headline Medium	标题中号
+Heatmap for this app	此应用的热力图
+Interactive Text	可交互文本
+Label Small	标签小号
+Last 14 Days	最近 14 天
+Last: $lastResetText	上次：$lastResetText
+Limit exceeded!	超出上限！
+Limit exceeded! Time to rest and reset for tomorrow.	超出上限！该休息了，明天重新开始。
+Material 3 Expressive preset optimized for the Zenith design system.	为 Zenith 设计系统优化的 Material 3 Expressive 预设。
+Most active around $displayHour $amPm	最活跃时段约为 $displayHour $amPm
+No 7d avg	无 7 日均值
+No category data	暂无分类数据
+No category usage	暂无分类使用记录
+No daily data for this app in this period	此应用在该时段没有每日数据
+No hourly data	暂无每小时数据
+No usage yet	暂无使用记录
+Other Analytics	其他分析
+Pause	暂停
+Pause Shield/Goal	暂停护盾/目标
+Paused indefinitely	已无限期暂停
+Peak Activity Hour	活跃高峰时段
+Peak Usage Hour	使用高峰时段
+Peak hour	高峰时段
+Primary reading experience.	主要阅读体验。
+Prime Activity Window	主要活跃时段
+Pro Presets	专业预设
+Productive Day!	高效的一天！
+Quick Actions	快捷操作
+Remove quick action	移除快捷操作
+Resume Now	立即恢复
+Row is full · remove a tile before adding another	这一行已满 · 先移除一个再添加
+Save Target	保存目标
+Section headers and navigation.	分节标题与导航。
+See Full List	查看完整列表
+Set a goal to help you stay mindful of your device usage	设定目标，帮你对设备使用保持觉察
+Shield Apps	护盾应用
+Shield Paused	护盾已暂停
+Show more	显示更多
+Since Last Charge/Reset	自上次充电/重置以来
+Start using apps and assigning them to categories to see insights here.	开始使用应用并把它们归类，这里就会出现洞察。
+Stats synchronized with system usage.	统计已与系统使用记录同步。
+Stop tracking limits for this app	停止追踪此应用的上限
+Tap to collapse extra insights	点按收起更多洞察
+Tap to expand extra insights	点按展开更多洞察
+Target Met	目标已达成
+Temporarily disable limits	临时关闭上限
+Title Large	标题大字
+Today's Opens	今日打开次数
+Top Activities	主要活动
+Top Category	最常用分类
+Top app	最常用应用
+Total $totalSessions unlocks	共 $totalSessions 次解锁
+Usage Pattern	使用模式
+Usage Trends	使用趋势
+Weekly Avg	周均
+You interacted with $totalAppsCount distinct applications and $totalWebsitesCount web domains today. Exploring a balanced variety of apps helps maintain mindful screen time.	今天你使用了 $totalAppsCount 个应用和 $totalWebsitesCount 个网站。多样且均衡的使用有助于保持有觉察的屏幕时间。
+You prefer to be active late at night. Be careful with blue light exposure before bed.	你偏爱深夜活动。睡前注意蓝光。
+Your peak activity period	你的活跃高峰时段
+Your productivity peaks in the morning. Use this time for tasks that require high concentration.	你的效率高峰在上午，把需要高度集中的任务放在这段时间。
+Zenith Design	Zenith 设计
+avg / session	平均 / 会话
+Time for a quick stretch!	该活动一下了！
+Times of Uses	使用次数
+Usage reset interval	使用重置间隔
+You're working towards your usage goal.	你正在朝使用目标前进。
+Zenith Shield is active for this app.	此应用已启用 Zenith 护盾。
+used this week	本周已用
+$remaining left	还剩 $remaining
+Bedtime is approaching. Take a final look before we lock things down.	快到就寝时间了，锁定前再看最后一眼。
+Blocked by Schedule	被计划拦截
+Break Started	休息开始
+Complete the linked goal to unlock	完成关联目标以解锁
+Complete the linked goal to unlock this app.	完成关联目标才能解锁此应用。
+Daily limit reached.\nCome back tomorrow.	已达每日上限。\n明天再来吧。
+Daily opening limit	每日打开次数上限
+Delay App	延迟打开应用
+Do 15 Pushups	做 15 个俯卧撑
+Double click to\nhide for 30s	双击隐藏 30 秒
+Enable this pause point?	启用这个暂停点？
+Estimated finish	预计结束
+Finish up soon and continue tomorrow.	尽快收尾，明天继续。
+Goal Achieved	目标已达成
+Goal Not Completed	目标未完成
+Goal achieved! You're doing great.	目标达成！做得不错。
+Goal unlocked! Stay productive.	目标已解锁！继续保持高效。
+Goals Progress: $percentage%	目标进度：$percentage%
+Guard this app with a Pause Point task	用暂停点任务守住这个应用
+Hold for 5s to use Emergency	长按 5 秒使用紧急次数
+I cannot do this now	我现在做不了
+Incentive Lock Active	激励锁已生效
+It will appear before you open blocked apps during focus, giving you a moment to pause before continuing.	专注期间打开被拦截的应用前会出现，给你一个停下来想一想的瞬间。
+It's Bedtime!	该睡觉了！
+Keep it up!	继续保持！
+Limit	上限
+Limit reached! Time to level up.	已达上限！该升级了。
+Look away at something 20 feet away	看 20 英尺外的东西
+Mission accomplished! Stay focused.	任务完成！保持专注。
+No Bonus Uses Left	没有额外次数了
+No apps shielded yet. Tap to choose the apps to block.	还没有加护盾的应用。点按选择要拦截的应用。
+No exceptions. Every app is redirected while armed.	没有例外，启用期间所有应用都会被重定向。
+No more sessions available tonight.	今晚没有可用的会话了。
+No reels on this day.	这一天没有短视频记录。
+Not on Allow-list	不在允许列表中
+Outstanding! You've met your target.	太棒了！你达成了目标。
+Per-app detail wasn't recorded for this day.	这一天没有记录按应用细分的数据。
+Per-app limits	按应用上限
+Pick at least one shielded app so the shield has something to block.	至少选一个加护盾的应用，护盾才有东西可拦。
+Pick at least one trigger app and one shielded app before the shield can protect you.	至少各选一个触发应用和护盾应用，护盾才能起作用。
+Pick at least one trigger app so the shield knows when to arm.	至少选一个触发应用，护盾才知道什么时候启动。
+Quit Web	退出网页
+Reels History	短视频记录
+Reels Shield limit	短视频护盾上限
+Reels left	剩余短视频
+Reels watched	已看短视频
+Remaining limit	剩余上限
+Rest is productive too. This app is restricted until your bedtime ends.	休息也是生产力。就寝结束前这个应用不可用。
+Save Limit	保存上限
+Save Shield	保存护盾
+Sends shielded apps back to your previous app	把带护盾的应用送回你上一个应用
+Settings are currently restricted	设置当前受限
+Setup incomplete	设置未完成
+Shared limit: $pool per day. Set $pool to use only the shared limit; values are clamped to 1–$pool.	共享上限：每天 $pool。设为 $pool 即只用共享上限；超出范围会限制在 1–$pool。
+Shield Settings	护盾设置
+Shielded apps bounce you back	带护盾的应用会把你弹回去
+Short Video Apps	短视频应用
+Stay focused! You're making great progress.	保持专注！你进展很好。
+Target reached! Keep the momentum going.	目标达成！保持节奏。
+Time to rest your eyes	该让眼睛休息了
+Today by app · tap an app to set its cap	今日按应用 · 点按应用设定上限
+Total reels	短视频总数
+Tracked Apps	追踪的应用
+Trigger apps arm the shield	触发应用会启动护盾
+Turn on Zenith's accessibility service so app switches can be detected	开启 Zenith 的无障碍服务才能检测应用切换
+Turn on Zenith's accessibility service so short-video reels can be detected	开启 Zenith 的无障碍服务才能检测短视频
+Use with Bonus	使用额外次数
+Used today	今日已用
+Uses limit reached.\nRefresh in $countdownText	次数已用完。\n$countdownText 后刷新
+Wait before reopening after being kicked out	被弹出后需等待才能重新打开
+Weekly limit reached.\nCome back next week.	已达每周上限。\n下周再来吧。
+While a trigger app is in the foreground the shield stays armed.	触发应用在前台时，护盾会一直保持启用。
+Whitelisted apps are the exception	白名单应用是例外
+Whitelisted apps can open shielded apps, and being in one disarms the shield.	白名单应用可以打开带护盾的应用，切过去时护盾会暂时解除。
+Wind Down	放松
+You made it! Keep up the good work.	你做到了！继续保持。
+You successfully completed this pause point.	你成功通过了这个暂停点。
+You've used your Wind Down session for this app. It's time to rest.	这个应用的放松时段已经用完了，该休息了。
+Your allowed apps are now accessible.	你允许的应用现在可以打开了。
+Your break will end automatically	休息会自动结束
+a goal app	一个目标应用
+left to $pkg	$pkg 还剩
+used this week	本周已用
+reels left	剩余短视频
+short video	短视频
+short videos	短视频
+this week	本周
+∞ left	剩余 ∞
+To Go	待完成
+To detect app launches instantly	即时检测应用启动
+Top Used Apps	最常用应用
+Turn On NFC	开启 NFC
+Type a website name to get suggestions	输入网站名称获取建议
+Under Budget	在上限内
+Variant Vanguard	变体先锋
+Voice Language	语音语言
+Web Cartographer	网页测绘师
+Weekend Warrior	周末战士
+Widget Wielder	小组件达人
+XP Hoarder	经验囤积者
+Your scheduled alarm is active	你设定的闹钟已生效
+a productive app	一个高效应用
+bug fixes	问题修复
+critical fix	关键修复
+days today	今日天数
+Align any QR code within the frame	把二维码放进框内
+All Apps	所有应用
+All apps are temporarily unblocked	所有应用已临时解锁
+All apps will be blocked	所有应用都会被拦截
+Allow	允许
+Allowed Bedtime Apps	就寝允许的应用
+An error occurred during automatic backup.	自动备份时出错。
+Android labels this permission as notification access. Only grant it to apps you trust, and revoke it anytime in Android Settings.	Android 把这项权限称为「通知使用权」。只授予你信任的应用，随时可以在系统设置里撤销。
+Announce alarm time when ringing	响铃时播报闹钟时间
+Any NFC tag will do.	任何 NFC 标签都可以。
+App Champion	应用冠军
+App Devotee	应用忠实用户
+App Legend	应用传奇
+App Protection	应用保护
+App Regular	应用常客
+App Selection	选择应用
+App Sprout	应用新芽
+App Stability	应用稳定性
+Apply Preset	应用预设
+Apply now	立即应用
+Apps protected by shields and goals	受护盾和目标保护的应用
+Apps stay blocked until the goal is completed, even after the window ends	目标完成前应用会一直保持拦截，即使时段结束
+Apps that belong to this category	属于此分类的应用
+Apps to open before alarm stops	闹钟停止前需要打开的应用
+Apps/Websites tabs listing Active Goals, Active Shields, and Schedules with sortable headers.	应用/网站两个标签页，列出进行中的目标、护盾和计划，表头可排序。
+Arm the incentive lock	启用激励锁
+Auto Backup saves periodic snapshots (3–24h interval) to a folder you choose.	自动备份会按 3–24 小时的间隔，把快照存到你选择的文件夹。
+Auto Quitter	自动退出者
+Auto Repeat Alarm	闹钟自动重复
+Avatar Borders	头像边框
+Back up and restore your entire Zenith setup so nothing is lost between devices or reinstalls.	备份并恢复整套 Zenith 设置，换设备或重装都不会丢。
+Backed up	已备份
+Backup Contents	备份内容
+Backup Guardian	备份守护者
+Backup location is not accessible.	备份位置无法访问。
+Banking apps detected on your device:	在你的设备上检测到这些银行应用：
+Battery Optimization	电池优化
+Be present in this moment.	就在此刻。
+Bedtime Activity	就寝时段活动
+Bedtime Bouncer	就寝守门员
+Bedtime Explorer	就寝探险家
+Bedtime Streak	就寝连续天数
+Bedtime ends in	就寝结束还剩
+Before You Continue	继续之前
+Best Personal Streak	最佳个人连续
+Best day	最好的一天
+Best streak on any single app	单个应用的最长连续
+Block	拦截
+Block apps behind puzzle	用拼图拦截应用
+Blocks non-allowed apps during your bedtime window and counts a streak for every night you respect it.	在就寝时段拦截未允许的应用，每坚持一晚记一次连续。
+Both the work length and rest length are tunable.	工作和休息的时长都可以调整。
+Brave dynamic color off	Brave 动态取色已关闭
+Break $currentSession/$totalSessions	休息 $currentSession/$totalSessions
+Bug Fixes	问题修复
+Button Sizes	按钮尺寸
+Button Types	按钮类型
+Calendar Seeker	日历寻路人
+Caller Configuration	呼叫方配置
+Camera unavailable right now, please try again	相机暂时不可用，请重试
+Can auto-open selected 'wake up' apps when dismissed so you start your morning routine.	关闭闹钟后可自动打开你选的「起床」应用，直接开始晨间流程。
+Catch Shorts in the act	当场抓住短视频
+Categorize App	应用归类
+Category Detail	分类详情
+Category Settings	分类设置
+Category details	分类详情
+Category name	分类名称
+Century Club	百次俱乐部
+Change banner	更换横幅
+Change photo	更换照片
+Change selection	更改选择
+Changes here must be applied via the floating Apply Settings button before leaving, Back is intercepted until then.	此处的修改必须点浮动按钮「应用设置」后才生效，在那之前返回键会被拦截。
+Changes save instantly and apply to the next generated pause task.	修改立即保存，并应用到下一个生成的暂停任务。
+Changing an alarm's time or days re-enables it automatically; the master switch in the header gates all alarms.	修改闹钟的时间或日期会自动重新启用它；顶部的总开关控制所有闹钟。
+Check the calendar overlay	检查日历浮层
+Choose App	选择应用
+Choose how you want to see your usage history starting from today.	选择从今天起你想怎样查看使用历史。
+Choose which goal you want to work on right now.	选择现在想推进哪个目标。
+Clean visualization	简洁可视化
+Cleaned once	已清理一次
+Clear all	全部清除
+Close Menu	关闭菜单
+Close for now	暂时关闭
+Close selection	关闭选择
+Clover 4	四叶草
+Code Hoarder	密码囤积者
+Complete a counting exercise	完成一次数数练习
+Complete overview	完成概览
+Complete the Zenith guided path	完成 Zenith 引导路径
+Complete your profile identity	完善你的个人资料
+Continue to App	继续使用应用
+Contrast Seeker	对比度探索者
+Cookie 12	Cookie 12
+Cookie 7	Cookie 7
+Could not save banner	无法保存横幅
+Could not save photo	无法保存照片
+Could not share profile	无法分享资料
+Count to $targetNumber	数到 $targetNumber
+Craft a custom performance profile	自定义性能档位
+Crimson Flame	绯红之焰
+Critical Fix	关键修复
+Curious Cat	好奇猫
+Custom Colors & Radius	自定义颜色与圆角
+Custom Overrides	自定义覆盖
+Custom Phrase	自定义短语
+Custom color	自定义颜色
+Custom hue	自定义色相
+Custom once	已自定义一次
+Custom profile	自定义档位
+Custom start	自定义开始
+Customize how blocking and interception overlays look, with a live preview of the real thing.	自定义拦截与拦截提示浮层的外观，并可实时预览真实效果。
+Daily XP	每日经验
+Daily avg	日均
+Data Doctor	数据医生
+Database Backups	数据库备份
+Day Maker	成就一天的人
+Days of history preserved	保留的历史天数
+Days under the screen target	低于屏幕目标的天数
+Days you blew past the limit	超出上限的天数
+Debug Goal Overlay	调试目标浮层
+Decide what Zenith may observe, store, and include in backups, with sensitive apps excluded before processing.	决定 Zenith 能观察、存储和备份什么，敏感应用会在处理前被排除。
+Define when your day starts	定义你的一天从几点开始
+Delay an app instead of blocking it	延迟打开应用，而不是直接拦截
+Delay before TTS starts after alarm	闹钟响后延迟多久开始语音播报
+Delayed Enable (3s)	延迟启用（3 秒）
+Denied. Open Settings to enable for QR scan tasks	已拒绝。请到设置中开启后使用扫码任务
+Describe what this category is for	描述这个分类的用途
+Deselect all	取消全选
+Developer Mode	开发者模式
+Zenith uses your device's built-in Text-to-Speech engine. If a language is missing, consider installing Google Speech Services from the Play Store.	Zenith 使用设备自带的文字转语音引擎。如果缺少某种语言，可以考虑安装 Google 语音服务。
+$allowedCount apps bypass bedtime	$allowedCount 个应用可跳过就寝限制
+$appName is blocked during your Pomodoro session.	番茄钟期间 $appName 被拦截。
+$base $unit	$base $unit
+$beforeLabel → $afterLabel	$beforeLabel → $afterLabel
+$categorizedCount of $visibleAppCount apps categorized · Tap a category for details	已分类 $categorizedCount/$visibleAppCount 个应用 · 点按分类查看详情
+$count sessions	$count 次会话
+$display will not fire again today.	$display 今天不会再响。
+$it at $alarmTime	$it 于 $alarmTime
+$limitText$periodText • $statusText	$limitText$periodText · $statusText
+$selectedCount Apps Selected	已选 $selectedCount 个应用
+$startDay $startMonth	$startMonth$startDay
+$startDay $startMonth - $endDay $endMonth	$startMonth$startDay – $endMonth$endDay
+$startDay-$endDay $startMonth	$startMonth$startDay–$endDay
+'Today's Usage' hero card, Yesterday/Trend stat cards, a 21-day history chart, and an hourly chart.	「今日使用」主卡片、昨日/趋势统计卡、21 天历史图表和每小时图表。
+A 'System Usage (21 Days)' chart with explanatory text about the calculation method.	「系统使用（21 天）」图表，并附计算方式说明。
+A Share button that renders your profile to an image you can send anywhere.	分享按钮，可把资料渲染成图片发到任意地方。
+A big wavy circular countdown that changes color between session, break, and paused states.	大幅波浪圆环倒计时，在会话、休息、暂停三种状态间变色。
+A device administrator activation prompt when enabling, and a PIN sheet for every sensitive change.	启用时会请求设备管理员权限，每次敏感修改都要输入密码。
+A donut chart per category, hourly bar chart (bedtime hours tinted), and weekly trend calendar.	每个分类的环形图、按小时的柱状图（就寝时段着色）和周趋势日历。
+A factory reset or deactivating the administrator in system settings cannot be blocked; Zenith warns you if it happens.	恢复出厂设置或在系统设置里停用管理员权限无法被阻止；一旦发生，Zenith 会提醒你。
+A featured carousel surfacing updates and shortcuts.	精选轮播，展示更新和快捷方式。
+A focus timer that breaks work into sessions separated by short breaks, with optional app lockdown during sessions.	把工作切成一段段会话、中间插入短暂休息的专注计时器，可选在会话期间锁定应用。
+A full alarm clock built to get you out of bed, integrated with Zenith's anti-oversleep tooling.	专为把你叫起床而做的闹钟，与 Zenith 的防赖床工具联动。
+A header card describing the task type.	描述任务类型的顶部卡片。
+A large breathing countdown ring showing when bedtime ends or starts, plus weekday picker.	大幅呼吸式倒计时圆环，显示就寝开始或结束时间，并可选择星期。
+A line about you (optional)	关于你的一句话（可选）
+A master toggle, an accessibility warning when the service is off, and three dedicated app lists.	一个总开关、无障碍服务关闭时的警告，以及三个独立的应用列表。
+A nightly mode that keeps you off distracting apps during sleep hours, gamified with streaks.	睡眠时段把你挡在干扰性应用之外的夜间模式，用连续天数做激励。
+A notification privacy explainer plus a cloud/local backup summary.	通知隐私说明，以及云备份/本地备份概览。
+A preview card with wordmark, headline, and body samples.	预览卡片，含标志、标题和正文示例。
+A red banner when editing is restricted by Lockdown hours.	锁定时段禁止编辑时显示的红色横幅。
+A search bar to quickly find apps and websites.	快速查找应用和网站的搜索栏。
+A sort control (Time / Name / Closest), a + button to add alarms, and a detailed edit sheet.	排序控件（时间/名称/最近）、添加闹钟的 + 按钮和详细编辑面板。
+A status card showing whether protection is active or whether administrator rights were revoked outside the app.	状态卡片，显示保护是否生效，或管理员权限是否在应用外被撤销。
+A tracked-app selector and a 14-day history chart showing daily usage broken down by app.	追踪应用选择器和 14 天历史图表，按应用展示每日使用。
+A visual progress ring showing remaining videos, alongside stat cards for today's usage, active apps, total lifetime count.	展示剩余短视频的进度圆环，以及今日使用、活跃应用、总计等统计卡。
+A weekday selector so the window only applies on chosen days.	星期选择器，让时段只在选定的日子生效。
+Accumulate Pomodoro focus time	累计番茄钟专注时间
+Accumulation - grow over time	累积型 · 随时间成长
+Accurate Zenith tracking	Zenith 精确记录
+Achievement tiers use custom roman numerals, collect higher tiers by growing streaks and saved time.	成就等级使用自定义罗马数字，靠延长连续天数和省下的时间来提升等级。
+Active Schedules	生效中的计划
+Active after midnight (00:00-04:00)	零点后活跃（00:00–04:00）
+Active based on schedule	按计划生效
+Active during midnight hours	夜间时段活跃
+Active focus schedules	生效中的专注计划
+Active in the fresh morning	清晨活跃
+Activity Heatmap	活跃热力图
+Add a bio...	写一句简介…
+Add an app to Private & Hidden Apps	把应用加入隐私与隐藏
+Adjusts font axes (weight, width, etc.) per text style and previews the result instantly.	按文本样式调整字体轴（字重、宽度等），并即时预览效果。
+Advanced mode can overwrite existing records, use it only when values look clearly wrong.	高级模式会覆盖已有记录，只在数值明显不对时使用。
+Alarm Behavior	闹钟行为
+Alarm Explorer	闹钟探索者
+Alarm Info	闹钟信息
+Alarm Sound	闹钟铃声
+Alarm Time	闹钟时间
+Alarm Volume	闹钟音量
+Alarm auto-repeat stopped	闹钟自动重复已停止
+Alarms ringing for you	闹钟正在为你响
+Align a saved QR code within the frame	把已保存的二维码放进框内
+Allows setting individual app limits below the shared limit, enforcing whichever limit is stricter.	允许把单个应用的上限设得比共享上限更低，实际以更严格的为准。
+An About section with developer-mode toggle and update options.	「关于」区块，含开发者模式开关和更新选项。
+An Advanced Repair Mode switch revealing today and days that already have records.	高级修复模式开关，展开后可查看今天和已有记录的日子。
+An expanding + button to add a Shield, Goal, or Schedule.	可展开的 + 按钮，用来添加护盾、目标或计划。
+Animated usage dashboard with a wavy progress bar, streak flame badge, and Yesterday/Trend cards.	动态使用仪表盘，含波浪进度条、连续火焰徽章和昨日/趋势卡片。
+Anti-uninstall: Zenith becomes a device administrator, so Android asks for an extra step before it can be uninstalled.	防卸载：Zenith 会申请设备管理员权限，卸载前 Android 会多要求一步确认。
+Applies the 20-20-20 rule: after a stretch of screen time you get a short, unskippable rest overlay.	执行 20-20-20 法则：一段屏幕时间后弹出短暂且不可跳过的休息浮层。
+Background Progress 40%	背景进度 40%
+Balance responsiveness vs battery: preset profiles, overnight monitoring pauses, and detection tuning.	在响应速度与耗电之间取平衡：预设档位、夜间暂停监测和检测微调。
+Battery usage, Peak Usage Hour, and Pause/Delete actions when a focus is active.	电池用量、使用高峰时段，以及专注进行中的暂停/删除操作。
+Blocking Mode can flip the list: Whitelist exempts the apps you allow, while Blacklist leaves everything allowed except the apps you pick to block.	拦截模式可以反转名单：白名单放行你允许的应用；黑名单则是除你选来拦截的应用外全部放行。
+Bounce you back to the home screen when a shielded app is opened while a trigger app is active.	触发应用在前台时打开带护盾的应用，会把你弹回主屏。
+Breaks usage down into Shield / Goal / Other categories and shows where your hours actually go.	把使用时间拆成护盾/目标/其他，让你看清时间到底花在哪。
+Bypass Restrictions and Private & Hidden Apps are managed via sheets inside General Settings.	「绕过限制」和「隐私与隐藏应用」在「通用设置」里的面板中管理。
+Category-colored ambient glow behind the home hero card; larger and brighter with today's usage	主页卡片后方按分类着色的环境光晕，用得越多越大越亮
+Choose App uses your goal apps automatically.	「选择应用」会自动使用你的目标应用。
+Classic guidance is ~20 minutes of work followed by ~20 seconds looking away, both sliders let you adapt it.	经典建议是工作约 20 分钟后看远处约 20 秒，两个滑块都可以按需调整。
+Color Theme swatches (including Dynamic and Custom), an Opacity slider, and a Full-Screen toggle.	配色主题色块（含动态和自定义）、透明度滑块和全屏开关。
+$accumulatedSeconds / $requiredSeconds seconds	$accumulatedSeconds / $requiredSeconds 秒
+$baseName (Copy)	$baseName（副本）
+$copyBase $suffix	$copyBase$suffix
+1 preset	1 个预设
+1 shield	1 个护盾
+A Weekly Edit Lock card (off by default) with a countdown note while it is active, and a confirmation dialog before each change that starts the lock.	「每周编辑锁」卡片（默认关闭），锁定期内显示倒计时，每次触发锁定的修改前都会弹确认框。
+A circular wavy progress header showing your total categorization percentage and mini pills for apps, websites, and custom categories.	环形波浪进度标题，显示整体分类完成度，并用小胶囊显示应用、网站、自定义分类的数量。
+A live Preview card rendering the actual overlay for 'Example App'.	实时预览卡片，真实渲染「示例应用」的浮层样式。
+A scheduled daily window (up to 2 hours) in which every Zenith restriction is lifted, making blocking sustainable instead of absolute.	每天一个定时窗口（最长 2 小时），期间所有 Zenith 限制都会解除，让拦截可持续而不是绝对。
+A toggle card and a large countdown ring ('Lockdown starts in…' / red 'ends in…' while active).	开关卡片和一个大倒计时圆环（「锁定将在…后开始」/ 生效时红色「还剩…」）。
+A toggle card, a Work Time slider (1–60 min), and a Rest Time slider (5–60 sec).	开关卡片、工作时间滑块（1–60 分钟）和休息时间滑块（5–60 秒）。
+A toggle card, a pulsing countdown ring ('Grace period ends in…' / 'Starts in…'), and time pickers.	开关卡片、呼吸式倒计时圆环（「宽限期还剩…」/「将在…后开始」）和时间选择器。
+A unified Private & Hidden Apps picker with Private and Hidden tabs, both available from General Settings and Privacy.	统一的「隐私与隐藏应用」选择器，含隐私和隐藏两个标签页，「通用设置」和「隐私」里都能进。
+A visual progress ring showing remaining videos, alongside stat cards for today's usage, active apps, total lifetime count, and shield status.	展示剩余短视频的进度圆环，以及今日使用、活跃应用、累计总数和护盾状态的统计卡。
+Activity heatmap, screen time streak, and an XP level that rewards staying under shield limits and hitting goal targets.	活跃热力图、屏幕时间连续天数和经验等级，奖励你守住护盾上限、达成目标。
+Add trusted apps (e.g. music, phone) to Allowed Apps so they skip the bedtime block, their Shields and Goals still apply.	把信任的应用（如音乐、电话）加入允许列表，让它们跳过就寝拦截，其护盾和目标仍然生效。
+Alarm cards grouped by day with name, oversized time, live countdown chip, and repeat/vibrate icons.	按日期分组的闹钟卡片，含名称、超大时间、实时倒计时和重复/振动图标。
+An Accessibility Mode toggle, Notification Interception controls, excluded notification apps, and a content-storage toggle.	无障碍模式开关、通知拦截控制、已排除的通知应用，以及内容存储开关。
+Apps are categorized as fully supported, partial support, or untested based on detection accuracy. Only apps capable of short video detection are listed.	应用按检测准确度分为完全支持、部分支持、未测试三类，只列出能检测短视频的应用。
+Automatically record time spent on all websites (not just shielded ones) and show them in usage stats	自动记录所有网站的停留时间（不只加护盾的），并显示在使用统计里
+Backup & Restore card with last-backup time, interval chips, and action buttons.	「备份与恢复」卡片，含上次备份时间、间隔选项和操作按钮。
+Best-effort app logcat (may be empty on some devices, app names redacted).	尽力获取的应用 logcat（部分设备可能为空，应用名已脱敏）。
+Blocking Mode flips that list: Whitelist exempts the apps you allow, Blacklist instead blocks only the apps you pick.	拦截模式会反转名单：白名单放行你允许的应用，黑名单则只拦截你选中的应用。
+Categorizes apps and websites into built-in categories (Social, Productivity, Games, Entertainment, etc.) or custom user categories.	把应用和网站归入内置分类（社交、效率、游戏、娱乐等）或自定义分类。
+Chooses light/dark theme, app font (including the GS Flex customizer), Dynamic Color on Android 12+, and the expressive color set.	选择亮/暗主题、应用字体（含 GS Flex 定制）、Android 12+ 的动态取色，以及表现力配色。
+Combine with Grace Period so breaks stay planned, not improvised.	配合宽限期使用，让休息按计划进行，而不是临时起意。
+Combine with Lockdown if you want editing protected while grace period is off.	想在宽限期关闭时也保护设置不被改，就配合锁定使用。
+Compares today with yesterday and highlights your weekly trend.	对比今天和昨天，并突出你的周趋势。
+Complete all your app goals to unlock!\nCurrently at $percentage% completion.	完成所有应用目标即可解锁！\n当前完成度 $percentage%。
+Configuration cards for durations, sessions, App Protection toggles, and the Allowed Apps picker.	时长、会话、应用保护开关和允许应用选择器的配置卡片。
+Controls global behavior: screen-time target, emergency recharge, delay-app duration, day start time, and permissions.	控制全局行为：屏幕时间目标、紧急充能、延迟打开时长、一天开始时间和权限。
+Controls the color theme, transparency, and layout of the bottom-sheet overlays shown when something is blocked.	控制被拦截时出现的底部浮层的配色、透明度和布局。
+Counts short videos watched across tracked apps, with every short-video feed sharing the same daily limit.	跨应用统计已看的短视频，所有短视频信息流共用同一个每日上限。
+Cumulative totals build up as you use your phone	累计总数会随着你使用手机而增长
+Curate the bedtime allowlist	整理就寝允许名单
+Current/best streak cards, a Bedtime Activity hourly chart, and History/Efficiency cards.	当前/最佳连续卡片、就寝时段每小时图表，以及历史/效率卡片。
+Custom Pause Point variants	自定义暂停点变体
+Custom Tuning exposes polling-delay sliders per context.	「自定义调参」为每种场景提供轮询延迟滑块。
+Custom roman tier icons from star up to trophy.	自定义罗马数字等级图标，从星星到奖杯。
+Custom unlocks a hue slider for a fully personal palette.	选「自定义」会解锁色相滑块，配色完全由你决定。
+Daily XP history with saved screen time per day.	每日经验历史，以及每天省下的屏幕时间。
+Daily target nudges	每日目标提醒
+Database Editor, Database Records viewer, System Usage Fetch, Data Repairment entries.	数据库编辑器、数据库记录查看器、系统使用记录抓取、数据修复入口。
+Deep-dive analytics of your screen time by day, hour, app, website, and focus category, plus personal insights.	按天、小时、应用、网站和专注分类深入分析你的屏幕时间，并给出个性化洞察。
+Defaults match the original values, so untouched tasks behave exactly as before.	默认值与原始设定一致，未改动的任务行为和以前完全相同。
+Deleting requires completing the 3-lever confirmation puzzle on purpose, friction helps you reconsider.	删除需要主动完成 3 个拉杆的确认拼图，这点阻力帮你再想一想。
+Detection algorithms only track short-video feeds, never home feeds, comments, or post descriptions.	检测算法只追踪短视频信息流，不涉及首页、评论或帖子描述。
+Detects and fixes missing or inconsistent days in your usage history.	检测并修复使用历史中缺失或不一致的日子。
+Detects patterns like peak hours, efficiency score, sessions, and a time profile (e.g. Night Owl).	识别高峰时段、效率评分、会话数，以及作息类型（如夜猫子）。
+Disabling lockdown mid-session deliberately requires the hardest confirmation.	会话中途关闭锁定，需要完成最严格的确认。
+Disabling the window mid-session requires the 10-lever confirmation but does not consume the weekly change; only window and days edits do.	会话中途关闭窗口需要完成 10 个拉杆的确认，但不占用每周一次的修改额度；只有改窗口和日期才占用。
+Display name	显示名称
+Display over other apps is required for blocking	拦截需要「在其他应用上层显示」权限
+Distinct apps ever tracked	累计记录过的应用数
+Distinct domains tracked	累计记录过的域名数
+Do $targetNumber $label	做 $targetNumber $label
+Do 15 Pushup	做 15 个俯卧撑
+Do Not Disturb	勿扰
+Domain Mapper	域名测绘者
+Done editing	完成编辑
+Done, I'm Awake!	好了，我醒了！
+Double Shift	双班
+Dream Keeper	守梦人
+Drill Sergeant	教官
+Duplicate selected	复制所选
+During lockdown hours you cannot add, edit, or delete shields, goals, or schedules.	锁定时段内无法新增、编辑或删除护盾、目标和计划。
+During the window, shields, schedules, and bedtime will not block any app.	窗口期间，护盾、计划和就寝都不会拦截任何应用。
+Dynamic Color follows your wallpaper; Expressive Colors adds livelier accents on top.	动态取色跟随壁纸；「表现力配色」会在此基础上加入更活泼的强调色。
+Early Kick ejects you from an app 5 minutes before its limit, great as a warning system.	提前提醒会在到达上限前 5 分钟把你弹出，很适合当预警。
+Edit App Settings	编辑应用设置
+Edit Category	编辑分类
+Edit bio	编辑简介
+Edit name	编辑名称
+Edit profile	编辑资料
+Editing shields, goals, and schedules is restricted during your set lockdown hours. Disable lockdown in settings to make changes.	锁定时段内不能编辑护盾、目标和计划。需要修改请先在设置里关闭锁定。
+Edits raw records (streaks, global stats), inspects the database, and runs Smart Repair.	直接编辑原始记录（连续天数、全局统计），检查数据库，并运行智能修复。
+Either an 'All data looks good!' message or a list of repairable days.	要么显示「数据一切正常！」，要么列出可修复的日子。
+Emerald Forest	翡翠森林
+Emptying the allowed-apps selection means every non-system app is blocked during sessions.	清空允许列表意味着会话期间所有非系统应用都会被拦截。
+Enable	启用
+Enable Sound	启用声音
+Enable Usage Glimpse	启用使用一瞥
+Enable another Pause Point type to continue, or register tags on an NFC-capable device.	再启用一种暂停点类型继续，或在支持 NFC 的设备上注册标签。
+Enable bedtime wind-down	启用就寝放松
+Enable developer mode in About to unlock extra categories and tools.	在「关于」里开启开发者模式，解锁额外分类和工具。
+Enable multiple task types so the challenge stays unpredictable.	多启用几种任务类型，让挑战保持不可预测。
+Enable smart repair on refresh	刷新时启用智能修复
+Enable the early kick	启用提前提醒
+Enable the goal caller voice	启用目标提醒语音
+Enable website auto-tracking	启用网站自动记录
+Enabling Instant Detection improves accuracy but asks for the accessibility service.	开启即时检测能提高准确度，但需要无障碍服务。
+Ending a session early requires the 10-lever confirmation, commit before you start.	提前结束会话需要完成 10 个拉杆的确认，开始前请想清楚。
+Entry Control: Mindful Gateway pauses before opening apps; Incentive Lock unlocks shields progressively as goals complete.	入口控制：正念之门会在打开应用前先暂停；激励锁会随着目标完成逐步解锁。
+Equip Border	装备边框
+Equipped (Tap to Unequip)	已装备（点按卸下）
+Eternal Flame	不灭之火
+Every badge in one place: explorer badges for trying features and tiered accumulation badges with unlock history.	所有徽章集中在这里：尝试功能的探索徽章，以及带解锁历史的等级累积徽章。
+Every moment is a fresh beginning.	每一刻都是新的开始。
+Everything about a single app: its usage, streak, limits, and the shield or goal attached to it.	单个应用的全部信息：使用情况、连续天数、上限，以及挂在其上的护盾或目标。
+Everything is Ready!	一切就绪！
+Exact Alarms	精确闹钟
+Explore chapters, review badges & mastery	探索章节，回顾徽章与精通度
+Explorer badges for trying Zenith features and tiered accumulation badges (star, moon, sun, comet, crown, diamond, trophy).	尝试 Zenith 功能获得的探索徽章，以及分级累积徽章（星、月、日、彗星、王冠、钻石、奖杯）。
+Extra Large	特大
+Eye Care Explorer	护眼探索者
+Fetched from App Usage	取自应用使用记录
+Fetches usage events directly from the OS to compare against Zenith's own database.	直接从系统抓取使用事件，与 Zenith 自己的数据库比对。
+Fewer enabled types = faster unblock, more types = stronger friction.	启用的类型越少解锁越快，越多阻力越大。
+Fires alarms with rich wake-up enforcement: pause-point dismiss missions, spoken phrases, gradual volume, and snooze limits.	闹钟支持强力叫醒：暂停点解除任务、语音播报、音量渐强和贪睡次数限制。
+First Bell	第一声铃
+First Block	第一次拦截
+First Brick	第一块砖
+First Code	第一个密码
+First Domain	第一个域名
+First Escape	第一次逃脱
+First Goal	第一个目标
+First Hoard	第一次囤积
+First Hour	第一个小时
+First Light	晨光初现
+First Plan	第一个计划
+First Save	第一次省下
+First Spark	第一点火花
+First Tap	第一次点按
+First Task	第一个任务
+First Touch	第一次触碰
+First Twist	第一次扭转
+First Week	第一周
+Float the tab bar	浮动标签栏
+Floating HUD	浮动 HUD
+Flow Finder	心流发现者
+Flow Keeper	心流守护者
+Focus Achievement!	专注成就！
+Focus Sage	专注智者
+Focus on what matters most.	专注于真正重要的事。
+Follow a breathing exercise	跟着做一次呼吸练习
+Font Explorer	字体探索者
+Font Test	字体测试
+For Goal Reminders and status	用于目标提醒和状态显示
+Forgotten PIN or a stuck screen? Open Zenith in Android settings 	忘了密码或界面卡住？在系统设置里打开 Zenith
+Found in System Stats only	仅在系统统计中找到
+Full Charge	满电
+Full-screen makes the sheet fill the display, useful if small sheets tempt you to peek around them.	全屏会让面板铺满显示区域，如果你容易从面板边上偷看，这个很有用。
+Fully supported apps offer precise detection, whereas partial support apps may occasionally miss or over-count swipes on secondary screens like comment sections or post details.	完全支持的应用检测精确；部分支持的应用在评论区、帖子详情等次级页面上偶尔会漏计或多计滑动。
+General settings blocks plus one card per category.	通用设置区块，加上每个分类一张卡片。
+Ghost Mode	隐身模式
+Ghost Protocol	幽灵协议
+Give the overlay a custom color	给浮层指定自定义颜色
+Glimpse User	一瞥用户
+Global preferences and the entry point to every category of Zenith's configuration.	全局偏好设置，也是 Zenith 各类配置的入口。
+Goal Apps Snapshot	目标应用快照
+Goal Crusher	目标粉碎者
+Goal Hunter	目标猎手
+Goal Lock	目标锁
+Goal Machine	目标机器
+Goal Setter	目标设定者
+Goal Settings	目标设置
+Goal Unlock	目标解锁
+Goals let apps run freely but reward staying under a usage limit with streaks and incentives.	目标让应用自由使用，但会奖励你守住使用上限——用连续天数和激励。
+Goals you are growing	正在培养的目标
+Grace Explorer	宽限期探索者
+Grace Period settings are locked (one change per week)	宽限期设置已锁定（每周只能改一次）
+Grace Period settings can only be edited once per week. Applying this change now locks all Grace Period settings (window and days) for 7 days, so make sure it is exactly what you want.	宽限期设置每周只能修改一次。现在应用这次修改，会把所有宽限期设置（时间窗口和日期）锁定 7 天，请确认这就是你要的。
+Grace period ends in	宽限期还剩
+Grand Scheduler	日程大管家
+Great job! Very low usage.	干得好！使用时间很短。
+Grouped Buttons	分组按钮
+Grouped lists of your custom categories, websites, and installed apps with their assigned category chips and suggested badges.	分组列出你的自定义分类、网站和已安装应用，附所属分类标签和建议徽章。
+Grouped rows with progress bars and numeric targets.	带进度条和数值目标的分组行。
+Grouped sections of switches and sub-settings, with links to Grace Period, Eye Care, Pomodoro, Lockdown, and Pause Point.	开关和次级设置的分组区块，并有通往宽限期、护眼、番茄钟、锁定和暂停点的入口。
+Grow your best bedtime streak	刷新你的最佳就寝连续
+Grow your best screen time streak	刷新你的最佳屏幕时间连续
+Guided Path Hub	引导路径中心
+Guided Path reset	引导路径已重置
+Guilty Pleasure	小小放纵
+HUD Pilot	HUD 飞行员
+Habit Former	习惯塑造者
+Handles app updates and changelog access.	处理应用更新和更新日志。
+Hang up	挂断
+Head Start	抢跑
+Header with the app icon (dimmed when blocked), streak badge, and SHIELD/GOAL type chip.	顶部含应用图标（被拦截时变暗）、连续徽章以及护盾/目标类型标签。
+High usage during bedtime.	就寝时段使用较多。
+Hold NFC tag near your phone	把 NFC 标签靠近手机
+Hold notifications until schedule ends	计划结束前暂缓通知
+Hold to Skip	长按跳过
+Hold to repair records	长按修复记录
+Home Decorator	主页装饰师
+Houdini Act	逃脱术
+Hour Hoarder	时间囤积者
+Hourly Carryover	每小时结余
+How about using	要不要试试
+How long should we pause?	暂停多久？
+How many times TTS repeats	语音播报重复几次
+How often to check when overlay is visible	浮层可见时多久检查一次
+I have read and understand the above. I accept the risks of using Zenith alongside my banking apps.	我已阅读并理解以上内容，接受在银行应用中使用 Zenith 的风险。
+I understand what Zenith can read and store.	我了解 Zenith 能读取和存储什么。
+I'll do it later (hold 5s)	稍后再做（长按 5 秒）
+I'm Awake!	我醒了！
+Identity Complete	身份已完善
+If Android backup is enabled, it can only restore preferences and light state such as streaks and timers. Usage history and notification logs are never included.	开启 Android 备份后，只能恢复偏好设置和连续天数、计时器这类轻量状态，使用历史和通知记录永远不会包含在内。
+If Android no longer lists Zenith as an administrator, use Re-activate to restore protection.	如果系统里 Zenith 不再显示为管理员，请用「重新激活」恢复保护。
+If detection feels slow, raise the profile first before touching custom sliders.	觉得检测偏慢，先往上调档位，别急着改自定义滑块。
+If you enable QR scanning, register codes first, otherwise the task cannot be satisfied. Same for NFC tags.	开启扫码后要先注册密码，否则任务无法完成。NFC 标签同理。
+In $countdownText	$countdownText 后
+In-memory app logs (DB, overlay and usage-bar-graph buffers, app names redacted).	内存中的应用日志（数据库、浮层与使用柱状图缓冲，应用名已脱敏）。
+Incentive Lock gives bonus uses at 25%/50% goal completion; disabling it starts a 1-hour countdown you can still cancel.	激励锁会在目标完成 25%/50% 时给出额外次数；关闭它会启动 1 小时倒计时，期间仍可撤销。
+Init failed	初始化失败
+Instant historical data	即时历史数据
+Intercept Notifications	拦截通知
+Interface Overlays: total usage pill, session HUD, usage glimpse, and current calendar event.	界面浮层：总使用胶囊、会话 HUD、使用一瞥，以及当前日历事件。
+Just name it - Zenith picks a random icon and color	只需起个名字，Zenith 会随机挑图标和颜色
+Just now	刚刚
+Keep Going	继续
+Keep Zenith updated with the latest features and stability improvements.	让 Zenith 保持最新功能与稳定性改进。
+Keep a week-long streak rolling	让一周的连续不断档
+Keep alarm volume from being lowered by the system	防止系统降低闹钟音量
+Keep the current streak burning	保持当前连续不断
+Keep typing...	继续输入…
+Last 21 Days (Global)	最近 21 天（全局）
+Latest Record	最新记录
+Layout options such as the floating tab bar and overlay appearance live here too.	浮动标签栏、浮层外观等布局选项也在这里。
+Let Zenith auto-quit an app	让 Zenith 自动退出应用
+Lets you manage the app's Shield or Goal directly, including pausing it temporarily.	可直接管理该应用的护盾或目标，包括临时暂停。
+Level $level	等级 $level
+Level milestones unlock titles and avatar borders you can equip from the card rows.	等级里程碑会解锁称号和头像边框，可在卡片行里装备。
+Lifetime XP piled up	累计堆积的经验值
+Limited Mode	精简模式
+Link a Goal	关联目标
+Lists all achievements grouped by Explorer and Accumulation with live progress.	按探索与累积分组列出所有成就，并显示实时进度。
+Lists all daily usage records so you can inspect exactly what the tracker has collected.	列出所有每日使用记录，方便你核对记录器到底采集了什么。
+Live DB and Overlay log viewers plus various test launchers.	实时数据库与浮层日志查看器，以及各种测试入口。
+Live monitoring data	实时监测数据
+Live-tune Zenith's variable Google Sans Flex typography, style by style.	逐样式实时调整 Zenith 的 Google Sans Flex 可变字体。
+Load preset	载入预设
+Loading Indeterminate	加载中
+Loading Progress 60%	加载进度 60%
+Lockdown Explorer	锁定探索者
+Locked In	进入锁定
+Long Break $currentSession/$totalSessions	长休息 $currentSession/$totalSessions
+Long Break Every	长休息间隔
+Long-press any item to enter multi-selection mode, then long-press again to toggle more items.	长按任意条目进入多选模式，再长按其他条目即可加入。
+Long-press to enter selection mode for bulk deletion (3-lever puzzle).	长按进入选择模式可批量删除（需过 3 个拉杆的拼图）。
+Lowering the shared limit on busy days automatically tightens per-app caps. The floating overlay displays your remaining limit and current session count.	忙碌的日子里调低共享上限，单个应用的上限会自动收紧。浮动浮层会显示剩余上限和当前会话数。
+Loyal Legend	忠诚传奇
+Loyal Pillar	忠诚支柱
+Loyal Regular	忠诚常客
+Loyal Veteran	忠诚老兵
+Mad Scientist	疯狂科学家
+Make Zenith yours: theme, fonts, dynamic color, expressive colors, and navigation layout.	把 Zenith 变成你的：主题、字体、动态取色、表现力配色和导航布局。
+Manual Backup exports on demand; Restore brings everything back and restarts the app.	手动备份按需导出；恢复会还原全部数据并重启应用。
+Manually verify and restore streaks from system history	从系统历史手动校验并恢复连续天数
+Marathon Mind	马拉松心智
+Match the switch sequence	按顺序拨动开关
+Match the switch sequence to continue	按顺序拨动开关以继续
+Math Challenge	数学挑战
+Max Operand	最大运算数
+Max Snooze Count	最大贪睡次数
+Maximum times you can snooze	最多可以贪睡几次
+May include background usage	可能包含后台使用
+Midnight Owl	午夜猫头鹰
+Midnight Walker	午夜行者
+Might not be accurate	可能不完全准确
+Milestone Reached!	达里程碑！
+Mindful Explorer	正念探索者
+Mindful Gateway, Session Overlay, Early Kick, and more	正念之门、会话浮层、提前提醒等
+Minutes before alarm rings again	几分钟后闹钟再次响起
+Monitor your day with a tiny floating pill	用一个悬浮小胶囊监测你的一天
+More frequent saves near daily limit	接近每日上限时更频繁地保存
+Morning Crew	早起派
+Morning Person	早起的人
+Most Used - Lifetime	最常用 · 累计
+Moves: $moves	步数：$moves
+Multiple apps scenario (Zenith, Settings, and Phone)	多应用场景（Zenith、设置和电话）
+My Schedule	我的计划
+NFC Master	NFC 大师
+NFC Scan	NFC 扫描
+NFC is not supported on this device	此设备不支持 NFC
+NFC tag accepted!	NFC 标签已接受！
+Name this app selection preset to easily apply it later.	给这套应用选择起个名字，以后一键套用。
+Name your category	给分类起名
+Named presets you can save, load, and delete (e.g. 'Work', 'Study').	可保存、载入和删除的命名预设（如「工作」「学习」）。
+Needs more usage for better stats	还需要更多使用数据才能出统计
+Never included	从不包含
+New Level	新等级
+New Streak (days)	新的连续天数
+New Version Available	有新版本可用
+New badge	新徽章
+New best streak: $streakDays days! Keep the momentum going!	新的最佳连续：$streakDays 天！保持势头！
+New installs need about 3 days of data before history and trends become reliable.	新装后大约需要 3 天数据，历史和趋势才可靠。
+New unlocks also pop up as a springy banner on the Profile screen.	新解锁的内容还会在「我的」页面以弹性横幅弹出。
+Next week	下周
+Night Off	夜间休息
+Night Sentinel	夜间哨兵
+Night Warden	夜间看守
+Night Watch	守夜
+No Chill	毫不松懈
+No XP override active	没有生效的经验值覆盖
+No XP recorded yet - check back tomorrow	还没有记录经验值 · 明天再来看看
+Highlight and About You sections with heatmap, snapshot stamps, and weekly stats.	「亮点」与「关于你」区块，含热力图、快照印章和周统计。
+Initializing database...	正在初始化数据库…
+Interactive test for InterceptBottomSheet expand behavior	拦截面板展开行为的交互测试
+Limited Accessibility Mode restricts the service to app-switch events only, disabling browser URL tracking and content/text inspection.	限制版无障碍模式只监听应用切换事件，会关闭浏览器网址记录和内容/文字读取。
+Local backups: Manual Backup and Auto Backup in Data Management write a ZIP with the full local database (including usage history) and the settings preference file. Store those files somewhere private or disable local auto backup.	本地备份：数据管理里的「手动备份」和「自动备份」会写出一个含完整本地数据库（含使用历史）和设置文件的 ZIP。请把它存放在私密位置，或关闭本地自动备份。
+NO TARGET	无目标
+No active schedules yet	还没有生效中的计划
+No alarms set	还没有设置闹钟
+No app breakdown available	暂无应用细分数据
+No app data for this week	本周暂无应用数据
+No apps can skip schedules, shields, or goals	没有应用可以跳过计划、护盾或目标
+No apps excluded	没有排除任何应用
+No apps found	未找到应用
+No apps or websites found	未找到应用或网站
+No codes saved yet	还没有保存的密码
+No crash has been caught yet	还没有捕获到崩溃
+No custom sub tasks yet. The default value will be used.	还没有自定义子任务，将使用默认值。
+No custom texts yet. The default sentences will be picked randomly.	还没有自定义文本，将随机使用默认句子。
+No data found anywhere	任何地方都没有找到数据
+No data stored	没有存储数据
+No data yet	暂无数据
+No earlier notifications	没有更早的通知
+No existing record	没有已有记录
+No goals	暂无目标
+No history data in the database.	数据库中没有历史数据。
+No history for past days	过去的日子没有历史记录
+No hourly data available	暂无每小时数据
+No hourly records found for today.	今天没有每小时记录。
+No individual app data available for this mode	此模式下没有单应用数据
+No installed tracked apps yet. Pick apps under Tracked Apps first.	还没有已安装的追踪应用，请先在「追踪的应用」里选择。
+No keylogging: Zenith never listens to or records keystrokes in either mode.	不记录按键：两种模式下 Zenith 都不会监听或记录键盘输入。
+No lifetime data yet	暂无累计数据
+No mission: the alarm dismisses directly, like before.	没有任务：闹钟和以前一样直接关闭。
+No presets saved yet.	还没有保存的预设。
+No saved NFC tags yet. Register one under Settings > Features > Pause Point, otherwise NFC missions fall back to waiting.	还没有保存的 NFC 标签。请到「设置 › 功能 › 暂停点」注册，否则 NFC 任务会退化为等待。
+No saved QR codes yet. Register one under Settings > Features > Pause Point, otherwise QR missions fall back to waiting.	还没有保存的二维码。请到「设置 › 功能 › 暂停点」注册，否则扫码任务会退化为等待。
+No sessions yet - complete a focus session	还没有会话 · 完成一次专注会话
+No suggestions found	没有找到建议
+No tags saved yet	还没有保存标签
+No target set	未设定目标
+No tier unlocked yet	还没有解锁任何等级
+No tracking, shields, or notification access. Stored data is deleted when added.	没有追踪、护盾或通知权限。添加应用后，已存数据会被删除。
+Not enough data yet for a snapshot insight. Keep using Zenith!	数据还不够，无法生成快照洞察。继续使用 Zenith 吧！
+Not now	现在不要
+Not selected	未选择
+Not supported	不支持
+Not supported on this device	此设备不支持
+Nothing is blocked: pick the apps to block	没有拦截任何应用：请选择要拦截的应用
+Nothing is uploaded automatically	不会自动上传任何内容
+Notification Policy	通知规则
+Notification Privacy	通知隐私
+Notification actions needed to silence and restore the alert.	静音和恢复提醒所需的通知操作。
+Notification data lives in Zenith's local app database. It is not encrypted at rest, but the Android app sandbox stops other apps from reading it, and Zenith never uploads it.	通知数据保存在 Zenith 的本地应用数据库中。它没有加密存储，但 Android 的应用沙箱会阻止其他应用读取，Zenith 也永远不会上传。
+Notification privacy controls exempt apps from interception and can avoid storing message titles/body text.	通知隐私设置可以让应用免于被拦截，并避免存储消息标题/正文。
+Notification title, body, and app name, but only for apps you have not excluded.	通知标题、正文和应用名，仅限你未排除的应用。
+Notifications caught by schedules	被计划捕获的通知
+Notifications for automatic database backups	自动数据库备份通知
+Notifications from selected apps will never be intercepted, silenced, or logged by Zenith during focus sessions or schedules. Saving deletes stored intercepted notifications for newly added apps.	专注会话或计划期间，所选应用的通知不会被 Zenith 拦截、静音或记录。保存时会删除新加入应用已存的被拦截通知。
+Notify 30 minutes before bedtime	就寝前 30 分钟提醒
+Number Slide	数字滑块
+Ocean Wave	海浪
+Off	关闭
+Off: settings can be edited at any time	关闭：设置随时可改
+On Fire	火力全开
+On. PIN required to turn it off	开启。关闭需要输入密码
+On: every change freezes these settings for 7 days	开启：每次修改都会把这些设置冻结 7 天
+Onboarding Triggers	引导触发条件
+Once $suffix	一次$suffix
+Once a Day	每天一次
+One change per week	每周只能改一次
+One random mission is picked each time the alarm fires. Missions reuse your global Pause Point setups (durations, QR codes, NFC tags).	每次闹钟响起会随机抽一个任务，任务沿用你在暂停点里的全局设置（时长、二维码、NFC 标签）。
+One shared daily limit for short videos, optional per-app limits, and an automatic back-press when a limit is reached. Apps are categorized as fully supported, partial support, or untested based on detection accuracy.	短视频共用一个每日上限，可选按应用设置上限，达到上限时自动返回。应用按检测准确度分为完全支持、部分支持、未测试。
+One task at a time.	一次一个任务。
+Only needed for QR scan tasks	仅扫码任务需要
+Only one task type?	只启用了一种任务？
+Only outside Lockdown hours	仅在非锁定时段
+Only show data recorded by Zenith. Previous days will appear empty.	只显示 Zenith 记录的数据，之前的日子会是空的。
+Only these apps can be interrupted by shields, goals, schedules, Pomodoro and the Mindful Gateway. Everything else stays allowed.	只有这些应用会被护盾、目标、计划、番茄钟和正念之门打断，其他应用都照常可用。
+Open $suggestedAppName instead	改为打开 $suggestedAppName
+Open Guided Path Hub	打开引导路径中心
+Open Last Crash Report	打开上次崩溃报告
+Open NFC Settings	打开 NFC 设置
+Open Overlay Appearance from here to style the blocking sheets themselves.	从这里进入「浮层外观」，设置拦截面板本身的样式。
+Open Zenith in Android Settings	在系统设置中打开 Zenith
+Open a suggested goal app	打开一个建议的目标应用
+Open level	开放等级
+Open the apps below to prove you're awake	打开下面的应用来证明你醒了
+Opened once	已打开一次
+Opening any shielded app while a trigger app is in the foreground sends you straight back home.	触发应用在前台时打开任何带护盾的应用，都会直接把你送回主屏。
+Optional Service	可选服务
+Optional. Pauses distracting notifications during focus sessions or schedules and can restore them afterwards.	可选。在专注会话或计划期间暂停干扰性通知，之后可以恢复。
+Optional. When on, protection can only be turned off outside your Lockdown window	可选。开启后，只能在锁定时段之外关闭保护
+Optional: pause notifications during focus or schedules	可选：专注或计划期间暂停通知
+Optionally blocks distracting apps for the whole session, enforced behind a puzzle.	可选在整个会话期间拦截干扰性应用，并通过拼图来强制执行。
+Optionally blocks turning protection off during Lockdown hours.	可选在锁定时段内禁止关闭保护。
+Organize your installed apps and websites into functional categories for clearer insights and streamlined blocking.	把已安装的应用和网站按用途归类，让洞察更清晰、拦截更省事。
+Other Apps Snapshot	其他应用快照
+Outside the window, all protections return automatically, no manual re-enabling needed.	窗口之外，所有保护会自动恢复，无需手动重新开启。
+Overdue by	已超时
+Overlay Active	浮层已生效
+Overlay Showing	浮层显示中
+Overlay Tinter	浮层着色器
+Override preset with your own fine-tuned axes	用自己微调的可变轴覆盖预设
+Override today's usage for a specific app	改写某个应用今天的用量
+Override total screen time for today	改写今天的总屏幕时间
+PIN must be 4-8 digits	密码必须为 4–8 位数字
+PINs do not match	两次密码不一致
+Paint overlays a custom hue	给浮层涂上自定义色相
+Palette Painter	调色师
+Parameter Details	参数详情
+Paste a tag ID (e.g. 04A13B8C5D80) if you already know it.	已知标签 ID 的话可以直接粘贴（如 04A13B8C5D80）。
+Patient Player	耐心玩家
+Pause Media	暂停媒体
+Pause Point Explorer	暂停点探索者
+Pause Point NFC tags saved	已保存的暂停点 NFC 标签
+Pause Point QR codes saved	已保存的暂停点二维码
+Pause Point Task	暂停点任务
+Pause Point Tasks	暂停点任务
+Pause Point task types mastered	已掌握的暂停点任务类型
+Pause Selected	暂停所选
+Pause between TTS repeats	语音重复之间的停顿
+Pause keeps app blocking on but lets notifications through; break has a 30 min cooldown.	暂停会保留应用拦截，但放行通知；休息有 30 分钟冷却。
+Pause monitoring during hours you never use your phone. Works with screen-off to save battery overnight.	在你从不使用手机的时段暂停监测，配合息屏可在夜间省电。
+Pause tracking in unused hours	闲置时段暂停记录
+Paused - Session $currentSession/$totalSessions	已暂停 · 会话 $currentSession/$totalSessions
+Every day	每天
+Full-screen goal caller alerts	全屏目标提醒
+Goal Achieved!	目标达成！
+Goal Caller	目标呼叫
+Protecting your focus...	正在守护你的专注…
+Restored Notifications	已恢复通知
+Test goal caller in 10 min	10 分钟后测试目标提醒
+Time for Wind Down	该放松了
+You've reached your target usage for $appName. Keep it up!	$appName 的目标用量已达成，继续保持！
+Zenith stopped unexpectedly	Zenith 意外停止
+(No Title)	（无标题）
+(log buffer unavailable)	（日志缓冲不可用）
+(logcat returned no lines for this app)	（此应用没有 logcat 输出）
+(logcat timed out)	（logcat 超时）
+(stack trace unavailable)	（堆栈不可用）
+A snappier experience than the default profile.	比默认档位更跟手的体验。
+Adult website blocked by Zenith	成人网站已被 Zenith 拦截
+Alarm #$num	闹钟 #$num
+Alarm Playback	闹钟播放
+Alarm playing	闹钟响铃中
+App couldn't be opened	无法打开应用
+App crashed - view report	应用崩溃了 · 查看报告
+Banking App in Use	银行应用使用中
+Banking Apps Detected	检测到银行应用
+Copy log	复制日志
+Could not load preferences; report not exported	无法读取偏好设置，报告未导出
+Could not open save location	无法打开保存位置
+Couldn't open app	无法打开应用
+Crash reports	崩溃报告
+Daily Report Prepared	日报已生成
+Diagnostic report saved	诊断报告已保存
+Early Kick: 5 minutes remaining	提前提醒：还剩 5 分钟
+Empty response body	响应内容为空
+Enter Safe Mode	进入安全模式
+Exit Zenith	退出 Zenith
+Export consent not confirmed	导出同意未确认
+Export diagnostic report (ZIP)	导出诊断报告（ZIP）
+Export or Share above.	请通过上方导出或分享。
+Foreground notification posted (camera=$cameraTypeActive)	前台通知已发布（相机=$cameraTypeActive）
+Games, video, and time-wasting scrolling	游戏、视频和消磨时间的刷屏
+Gentler on battery with reduced background checks.	降低后台检查频率，更省电。
+Go to channel	前往频道
+Hide technical details	隐藏技术细节
+Instagram Lite	Instagram Lite
+It's $alarmTime	到 $alarmTime 了
+Keeps alarm sound running in the background	在后台保持闹钟响铃
+Line $line: $message	第 $line 行：$message
+Max Battery	极致省电
+Maximum battery savings with minimal background activity.	最大限度省电，后台活动降到最低。
+Maximum speed for gaming and time-sensitive moments.	游戏和对时间敏感的时刻使用最高速度。
+Message : $message	消息：$message
+Messaging, social feeds, and communities	通讯、社交动态与社区
+Mozilla/5.0 (Linux; Android) Zenith	Mozilla/5.0 (Linux; Android) Zenith
+Network error	网络错误
+No active focus rules	没有生效中的专注规则
+No crash details were saved, but the app can be restarted or 	没有保存崩溃详情，但应用可以重启或
+No sub-task variants for $type	$type 没有子任务变体
+Notifications are working correctly!	通知工作正常！
+Notifies you when you reach your app usage goals	达到应用使用目标时通知你
+Pending (9 PM)	待处理（晚 9 点）
+Penny Saved	省下一分钱
+Per-hour drill-down lists ('Apps used at HH:00') with Usage/Recent sorting.	按小时下钻的列表（「HH:00 使用的应用」），可按使用量/最近排序。
+Per-type controls, e.g. wait duration, breathing rounds, steps, grid size, math range, counting target, or the typing-text pool.	按类型的参数控制，例如等待时长、呼吸轮数、步数、网格尺寸、数学范围、数数目标或待打字文本库。
+Performance Profile	性能档位
+Performance Profile sets how aggressively Zenith detects app opens (higher = snappier, more battery).	性能档位决定 Zenith 检测应用打开的频率（越高越跟手，也更耗电）。
+Performance Tuner	性能调校
+Periodically copy the full database (history included) to a folder	定期把完整数据库（含历史）复制到某个文件夹
+Pick App	选择应用
+Pick a category for this app	为此应用选择分类
+Pick a cloud-synced folder (e.g. Drive) as the auto-backup location for off-device safety.	选一个云同步文件夹（如 Drive）作为自动备份位置，实现设备外保存。
+Pick a few trigger apps you actually work inside, and the shield arms every time you open one.	挑几个你真正在用的触发应用，每次打开它们护盾就会启动。
+Pick a lever count and an optional time limit	选择拉杆数量和可选的时间限制
+Pick an app to test the overlay	选一个应用来测试浮层
+Pick an operator (+ − × ÷) and max operand for a new sub task	为新子任务选择运算符（+ − × ÷）和最大运算数
+Picks a random installed launcher app	随机选择一个已安装的桌面应用
+Pill Keeper	胶囊守护者
+Pin Zenith widgets to home	把 Zenith 小组件固定到桌面
+Pin the total usage pill	固定总使用胶囊
+Pixel Circle	像素圆环
+Plan a realistic window (max 2 hours) and repeat days, then double-check the confirmation dialog. With the edit lock enabled, even unselecting a single day counts as the weekly change.	规划一个现实的时间窗口（最长 2 小时）和重复日期，然后仔细看确认弹窗。开启编辑锁后，连取消勾选一天都算作每周的那次修改。
+Play sound when alarm rings	闹钟响时播放声音
+Please check this box before opening settings.	打开设置前请先勾选此项。
+Please check this box before proceeding	继续前请先勾选此项
+Please choose a save location and check this box before exporting	导出前请选择保存位置并勾选此项
+Please disable Zenith accessibility before opening sensitive apps to avoid unexpected restrictions.	打开敏感应用前请先关闭 Zenith 的无障碍服务，避免被意外限制。
+Plenty of time left, can take it easy	还有充裕时间，可以从容检查
+Pomodoro Timer	番茄钟
+Notifications for bedtime and wind down mode	就寝与放松模式的通知
+script exceeded operation budget ($maxOps)	脚本运算次数超限（$maxOps）
+script exceeded time budget	脚本执行时间超限
+$appName is open. Turn off Zenith accessibility for safety.	$appName 正在打开。为安全起见，请关闭 Zenith 的无障碍服务。
+$hourFormatted $amPm	$amPm $hourFormatted
+$hourFormatted:$minuteStr $amPm	$amPm $hourFormatted:$minuteStr
+$name() needs at least one number	$name() 至少需要一个数字
+--- App log (last $MAX_LOG_TAIL_LINES lines) ---	--- 应用日志（最后 $MAX_LOG_TAIL_LINES 行）---
+--- Stack trace ---	--- 堆栈信息 ---
+... (truncated at 256KB)	…（已在 256KB 处截断）
+=== Zenith DB Log Dump ===	=== Zenith 数据库日志转储 ===
+=== Zenith Overlay Log Dump ===	=== Zenith 浮层日志转储 ===
+=== Zenith Usage Graph Log Dump ===	=== Zenith 使用图表日志转储 ===
+==== Zenith Crash Report ====	==== Zenith 崩溃报告 ====
+Creating database instance (version=37, journal=WAL)	正在创建数据库实例（version=37，journal=WAL）
+Device  : $device	设备：$device
+Error   : $exceptionClass	错误：$exceptionClass
+Preparing report...	正在准备报告…
+Protection active	保护已生效
+Protection is off	保护已关闭
+Protection turned off	已关闭保护
+Protection can only be turned off outside Lockdown hours	只能在锁定时段之外关闭保护
+Populate with System Data	用系统数据填充
+Power & Overlay	电源与浮层
+Power Save Mode	省电模式
+Power Saving	省电
+Power tools: database editor, repair utilities, live logs, onboarding triggers, and UI test harnesses.	进阶工具：数据库编辑器、修复工具、实时日志、引导触发条件和 UI 测试面板。
+Pre-debug XP restored	调试前的经验值已恢复
+Prefer Private for banking, authenticator, health, or messaging apps; use Hidden when you only want to hide screen time without disabling monitoring.	银行、验证器、健康或通讯类应用建议设为「隐私」；如果只想隐藏屏幕时间而不停止监测，用「隐藏」。
+Prefer Smart Repair over manual edits unless you know exactly what you're changing.	除非你完全清楚改的是什么，否则优先用智能修复而不是手动编辑。
+Preset Saver	预设保存者
+Preset chips (Zenith / Neo / Impact / Airy) and a custom switch unlocking fine-grained axis sliders.	预设选项（Zenith / Neo / Impact / Airy）和一个解锁精细轴滑块的自定义开关。
+Presets are a fast way to A/B different axis combinations.	预设可以快速对比不同轴组合的效果。
+Presses back automatically when opening or scrolling short videos once the shared limit or an app limit is reached.	达到共享上限或应用上限后，打开或滑动短视频时会自动替你按返回。
+Prevent Volume Drop	防止音量被降低
+Prevent system from killing Zenith	防止系统杀掉 Zenith
+Preview Sound	试听声音
+Previous week	上周
+Private & Hidden vs Bypass Restrictions	隐私与隐藏 vs 绕过限制
+Private and Hidden control what Zenith sees or counts. Bypass Restrictions only skips blocking.	「隐私与隐藏」控制 Zenith 看到和统计什么，「绕过限制」只跳过拦截。
+Private and hidden apps, accessibility mode, notification privacy	隐私与隐藏应用、无障碍模式、通知隐私
+Private apps and Excluded Notification Apps are never inspected for content, silenced, or stored. Adding an app to either list deletes its stored intercepted notifications.	隐私应用和已排除的通知应用不会被检查内容、静音或存储。把应用加入任一列表，都会删除它已存的被拦截通知。
+Private apps and Excluded Notification Apps are skipped before inspection. With Store Notification Contents off, titles and bodies are not saved. Everything stays in Zenith's local database and is never uploaded.	隐私应用和已排除的通知应用会在检查前被跳过。关闭「存储通知内容」后，标题和正文都不会保存。所有数据都留在 Zenith 的本地数据库中，永不上传。
+Private apps: marking an app as private deletes its stored usage rows, intercepted notifications, and shield configuration from Zenith.	隐私应用：把应用标为隐私，会从 Zenith 中删除它的使用记录、被拦截通知和护盾配置。
+Private ignores the app completely. Hidden only removes it from stats.	「隐私」完全忽略该应用，「隐藏」只是把它从统计中移除。
+Private: fully ignored; stored data is purged.	隐私：完全忽略，已存数据会被清除。
+Profile Identity	个人身份
+Profile Shapes	资料形状
+Profile XP set to level $level (achievements frozen)	资料经验已设为等级 $level（成就冻结）
+Progress not perfection.	要进步，不要完美。
+Progressively unlock shields as you complete app goals. Bonus uses are awarded at 25% and 50% progress.	完成应用目标可逐步解锁护盾，进度到 25% 和 50% 时各奖励一次额外使用。
+Protect an app with Shield	用护盾保护应用
+Protect data with a backup	用备份保护数据
+Provides category filters and bulk or individual categorization options.	提供分类筛选，以及批量或逐个归类。
+Pull down anywhere to refresh your stats.	在任意位置下拉刷新统计。
+Pull down to refresh the stats.	下拉刷新统计。
+Pull down to refresh, with Smart Repair enabled it also recalculates inconsistent records.	下拉刷新；开启智能修复后，还会重新计算不一致的记录。
+Puzzle solved in $moves moves!	用了 $moves 步解开拼图！
+QR Master	二维码大师
+QR Scan	二维码扫描
+QR Scan and NFC Scan register their codes and tags right here on this screen.	二维码扫描和 NFC 扫描就在这个页面注册密码和标签。
+Queue a fake unlock and open Profile to see the in-app notification	排一个假解锁，然后打开「我的」查看应用内通知
+Quick Actions row (Bedtime, Alarm, Stats, Pomodoro) and Apps/Websites tabs with active Goals & Shields.	快捷操作行（就寝、闹钟、统计、番茄钟），以及带进行中目标与护盾的应用/网站标签页。
+Quick Categories	快捷分类
+Ramp up volume over 30 seconds	30 秒内音量渐强
+Random tasks enabled ($count types)	已启用随机任务（$count 种）
+Raw view of every recorded daily usage row stored by Zenith.	查看 Zenith 存储的每一条每日使用原始记录。
+Re-activate Device Administrator	重新激活设备管理员
+Re-index from App Records	从应用记录重建索引
+Re-indexing history records	正在重建历史记录索引
+Re-runs onboarding flows and provides functional test surfaces (overlays, TTS, fonts).	重跑引导流程，并提供功能测试面板（浮层、语音、字体）。
+Re-trigger alarm every 5 min if you don't use your phone within 1 min after dismissing	关闭闹钟后 1 分钟内没有使用手机，则每 5 分钟重新响铃
+Read-only by design, nothing here modifies your data.	设计上只读，这里不会修改你的数据。
+Ready for NFC tag scan tasks	NFC 标签扫描任务已就绪
+Ready to Focus	准备专注
+Ready to scan	可以扫描了
+Rebuilding database after failure...	失败后正在重建数据库…
+Recalculate apps	重新计算应用
+Receive notifications to reach your daily target	接收通知以达成每日目标
+Recharge Duration	充能时长
+Recorded Today	今日已记录
+Recover a broken streak	修复断掉的连续
+Recovered once	已恢复一次
+Reels tab details	短视频标签页详情
+Refresh app usage from system	从系统刷新应用使用数据
+Refresh list of installed apps	刷新已安装应用列表
+Refresh usage stats every time you open the stats screen. Enable this if you experience data inconsistency.	每次打开统计页都刷新使用数据。如果遇到数据对不上，可以开启。
+Register a QR code first	请先注册二维码
+Register an NFC tag first	请先注册 NFC 标签
+Registers Zenith as a device administrator so Android requires an extra deactivation step before the app can be uninstalled.	把 Zenith 注册为设备管理员，这样卸载前 Android 会多要求一步停用确认。
+Regular Shield	普通护盾
+Remind of Goal	提醒目标
+Remind tomorrow	明天再提醒
+Remove $domain	移除 $domain
+Remove banner	移除横幅
+Remove from lifetime stats?	要从累计统计中移除吗？
+Remove photo	移除照片
+Rendering card...	正在渲染卡片…
+Renders sample text and specimens at display size so typography changes can be evaluated quickly.	以展示用字号渲染示例文字，方便快速评估字体改动。
+Repair Source (New Value)	修复来源（新值）
+Repair from System Stats	从系统统计修复
+Repairing Data...	正在修复数据…
+Repeat Days	重复日期
+Require a task before a block overlay lets you through	拦截浮层放行前必须完成一个任务
+Required for Bedtime DND	就寝勿扰需要此权限
+Required for instant detection and blocking of shielded apps.	即时检测和拦截带护盾的应用需要它。
+Required for precise reset tasks	精确重置任务需要它
+Required to see which apps are being used and track your focus time.	查看正在使用的应用、记录专注时间需要它。
+Required to show shields. May require ADB on some Go devices.	显示护盾需要它。部分 Go 版设备可能需要通过 ADB 授予。
+Required to show the focus shield over distracting apps.	在干扰性应用上显示专注护盾需要它。
+Requires a user-set 4-8 digit PIN to turn protection off or change it.	关闭或修改保护都需要输入你设置的 4–8 位密码。
+Requires completing a small task before a block overlay lets you through, a speed bump against mindless unblocking.	拦截浮层放行前必须完成一个小任务，给无意识解锁加个减速带。
+Reset & Trigger Stats Onboarding	重置并触发统计引导
+Reset & Trigger Update Onboarding	重置并触发更新引导
+Reset All	全部重置
+Reset All Hourly Data	重置全部每小时数据
+Reset Bedtime Streak	重置就寝连续
+Reset Guided Path	重置引导路径
+Reset XP Debug Override	重置经验调试覆盖
+Reset current and best bedtime streaks to 0	把当前和最佳就寝连续天数清零
+Reset stats on full charge	充满电时重置统计
+Reset the puzzle if not solved in time	超时未解开则重置拼图
+Responsiveness & battery balance	响应速度与耗电平衡
+Rest Time	休息时间
+Restart in Safe Mode	以安全模式重启
+Restore Data	恢复数据
+Restore Data?	恢复数据？
+Restore shows a metadata confirmation sheet first, verify the date before proceeding.	恢复前会先显示元数据确认面板，请核对日期再继续。
+Restore successful! Restarting app...	恢复成功！正在重启应用…
+Restoring will permanently overwrite your current settings and data with the selected backup.	恢复会用所选备份永久覆盖当前的设置和数据。
+Restrict app usage 30-min before bedtime	就寝前 30 分钟限制应用使用
+Restrict editing during specific hours	在特定时段禁止编辑
+Review and remove websites Zenith has tracked	检查并移除 Zenith 已记录的网站
+Rhythm Finder	节律发现者
+Ring Master	响铃大师
+Routes into categorized settings: Features, Appearance, Performance, Data Management, and Developer.	分流到各类设置：功能、外观、性能、数据管理和开发者。
+Royal Amethyst	皇家紫水晶
+Rules & Keywords	规则与关键词
+Run Streak Recovery	运行连续天数恢复
+Run this after reinstalling the app or changing system clock settings.	重装应用或修改过系统时间后，请运行一次。
+Runs repeating focus/break cycles with configurable lengths, session counts, and long-break cadence.	按可配置的时长、会话数和长休息节奏，循环运行专注/休息。
+SAFE MODE	安全模式
+SQLite format 3	SQLite format 3
+Sanitized settings (values and counts only).	脱敏后的设置（仅数值和计数）。
+Save App Selection	保存应用选择
+Save Changes	保存修改
+Save Data	保存数据
+Save Data (Near)	保存数据（较近）
+Save Day Start Time	保存一天开始时间
+Save Defaults	保存默认值
+Save Delay	保存延迟
+Save Duration	保存时长
+Save Mode	保存模式
+Save PIN	保存密码
+Save Preset	保存预设
+Save Schedule	保存计划
+Save Settings	保存设置
+Save a Pomodoro preset	保存番茄钟预设
+Save a full local copy (usage history + settings) to a file now	现在就保存一份完整本地副本（使用历史 + 设置）
+Save app exclusions	保存应用排除
+Save current	保存当前
+Save location	保存位置
+Save notification exclusions	保存通知排除
+Save time under shield limits	守住护盾上限省下的时间
+Saved file	已保存文件
+Saved in Database	已存入数据库
+Saved in Database: $formattedTime	已存入数据库：$formattedTime
+Scan NFC Tag	扫描 NFC 标签
+Scan Timing	扫描时机
+Scan a QR code	扫描二维码
+Scan a QR code that matches one of your saved codes	扫描一张与你已保存密码匹配的二维码
+Scan a registered NFC tag	扫描已注册的 NFC 标签
+Scan the QR code to proceed	扫描二维码以继续
+Scan to register	扫描注册
+Scanning paused. Turn it on to register tags.	扫描已暂停，开启后才能注册标签。
+Scans history for gaps or wrong values and walks you through repairing selected days.	扫描历史中缺失或错误的数值，并引导你修复选定的日子。
+Schedule Keeper	计划守护者
+Schedule Settings	计划设置
+Schedule hours during which Focus-screen editing is completely blocked, protecting your controls from your future self.	设定一个时段，完全禁止编辑专注页的规则，防止未来的你乱改设置。
+Schedules activate shields automatically at set days and times.	计划会在设定的日期和时间自动启用护盾。
+Screen Off	息屏
+Screen Time Streak	屏幕时间连续
+Screen info	屏幕信息
+Scroll to earlier weeks	查看更早的周
+Scroll to later weeks	查看更晚的周
+Android Auto Backup excludes the usage/notification database, but local backups you create from Data Management include it, so store them privately.	Android 自动备份不包含使用/通知数据库，但你在数据管理里创建的本地备份会包含它，请妥善保管。
+Android Cloud Backup: the system backup rules allow only two local preference files, so zenith_database is never included in Android Auto Backup or device-to-device transfers.	Android 云备份：系统备份规则只允许两个本地偏好文件，所以 zenith_database 永远不会进入 Android 自动备份或设备间迁移。
+Auto Backup and Manual Backup in Data Management copy the full database, including usage history. Keep those files private.	数据管理里的自动备份和手动备份会复制完整数据库（含使用历史），请把这些文件放在私密位置。
+Bypass Restrictions only skip schedules, shields, and goals; those apps are still tracked. Use Private & Hidden Apps when you want an app ignored or hidden from stats.	「绕过限制」只跳过计划、护盾和目标，这些应用仍会被统计。想让应用被完全忽略或从统计中隐藏，请用「隐私与隐藏应用」。
+Data control: you can clear history or reset database logs anytime from Data Management settings.	数据控制：随时可以在「数据管理」设置里清除历史或重置数据库日志。
+Diagnostic ground truth pulled straight from Android's UsageStatsManager using Digital Wellbeing logic.	诊断基准值，按数字健康（Digital Wellbeing）的逻辑直接从 Android 的 UsageStatsManager 读取。
+Disabling interception does not revoke Android notification access. Revoke it in Android Settings if you want the system permission removed entirely.	关闭拦截不会撤销 Android 的通知使用权。想彻底移除系统权限，请到系统设置里撤销。
+Editorial hero treatments.	编排式主视觉样式。
+Enable Weekly Edit Lock once your window is settled to protect it from impulsive edits; turning the lock back off requires the 10-lever confirmation.	窗口定下来后开启每周编辑锁，防止冲动改动；关掉这把锁需要完成 10 个拉杆的确认。
+Export time, app version and flavor.	导出时间、应用版本和变体。
+For QR/NFC scan: how many codes/tags are saved and a shortcut to the QR/NFC setup screens.	扫码/NFC：已保存多少密码/标签，以及通往扫码/NFC 设置页的快捷入口。
+Gleam Changelog	Gleam 更新日志
+Global Axis Override (Simple Custom)	全局轴覆盖（简易自定义）
+If you enable QR/NFC scanning, register codes/tags first, otherwise the task cannot be satisfied.	开启扫码/NFC 后请先注册密码/标签，否则任务无法完成。
+Last read: $lastScanned	上次读取：$lastScanned
+Last read: $scanned	上次读取：$scanned
+Limited mode reduces what Android sends to Zenith. The Accessibility permission itself stays granted until you revoke it in Android Settings.	精简模式会减少 Android 发送给 Zenith 的内容。无障碍权限本身仍会保留，直到你在系统设置里撤销。
+Limited mode requests ONLY app-switch events. Content-change events, text-change events, interactive window trees, and key-event filtering are not requested. Browser URL tracking and the back-key overlay shortcut stop working; mindful messages and app shields keep working.	精简模式只请求应用切换事件，不请求内容变化、文字变化、可交互窗口树和按键事件过滤。浏览器网址记录和返回键浮层快捷方式会失效，正念提示和应用护盾照常工作。
+Mid (<5m)	中等（<5 米）
+Mid (>1m)	中等（>1 米）
+No apps in this category have usage on $dayLabel. Use Usage Stats to tag apps or pick another day.	此分类中的应用在 $dayLabel 都没有使用记录。可到「使用统计」给应用归类，或换一天查看。
+No trigger apps yet. Tap to choose what activates the shield.	还没有触发应用。点按选择什么会启动护盾。
+No websites recorded yet	还没有记录任何网站
+Nothing is blocked by default. Only the apps you add as blocked can be interrupted by shields, goals, schedules, Pomodoro, the Mindful Gateway, and Bedtime. A blocked app without a shield gets a mindful pause before it opens. Everything else stays allowed.	默认不拦截任何应用。只有你加入拦截名单的应用会被护盾、目标、计划、番茄钟、正念之门和就寝限制打断；加了拦截但没有护盾的应用，打开前会先过一个正念暂停。其他应用都照常可用。
+Opening a shielded app in that window returns you to the app you came from.	在该窗口内打开带护盾的应用，会把你送回原来的应用。
+Optional Weekly Edit Lock (off by default): when enabled, changing the window or days is limited to one change per week, and each change starts a 7-day lock on these settings only. Your app blocking is never affected.	可选的每周编辑锁（默认关闭）：开启后，修改窗口或日期每周只能改一次，每次修改只把这些设置锁定 7 天。应用拦截完全不受影响。
+Optional companions: wind-down notification before bed, Do Not Disturb, and pre-bed restrictions.	可选配套：睡前放松通知、勿扰模式，以及睡前限制。
+Pausing asks for a duration via the lever sheet; deleting requires the 3-lever puzzle.	暂停会通过拉杆面板询问时长；删除需要通过 3 个拉杆的拼图。
+Private & Hidden Apps is one sheet with two levels: Private apps are fully ignored and purged; Hidden apps remain monitored but are excluded from stats.	「隐私与隐藏应用」是一个面板里的两级设置：隐私应用会被完全忽略并清除数据；隐藏应用仍被监测，但不计入统计。
+Private & hidden apps, accessibility mode, notification privacy	隐私与隐藏应用、无障碍模式、通知隐私
+Search Results	搜索结果
+Search apps and websites...	搜索应用和网站…
+Search hidden apps...	搜索隐藏的应用…
+Search private apps...	搜索隐私应用…
+Second Chance	第二次机会
+See all achievements	查看所有成就
+See months of usage patterns	查看数月使用规律
+Selectable profile circles, unused-hours time pickers, and threshold sliders with reset buttons.	可选资料头像、闲置时段选择器，以及带重置按钮的阈值滑块。
+Selected Folder	已选文件夹
+Selected Websites	已选网站
+Sentence to type	要输入的句子
+Sequence matched!	顺序正确！
+Service is active and detecting launches instantly	服务已生效，正在即时检测启动
+Session $currentSession/$totalSessions	会话 $currentSession/$totalSessions
+Session check for: $currentPkg (stale may cause duplicate)	检查会话：$currentPkg（状态过期可能导致重复）
+Set Goal	设置目标
+Set a daily screen time target	设置每日屏幕时间目标
+Set a daily window where all restrictions are lifted (max 2 h; optional weekly edit lock)	设置一个每日窗口，期间所有限制解除（最长 2 小时；可选每周编辑锁）
+Set an alarm	设置闹钟
+Set how long it takes to recover one emergency use count	设置恢复一次紧急使用需要多久
+Set how many seconds to wait before reopening an app	设置重新打开应用前要等多少秒
+Set lockdown for your most impulsive hours (e.g. late night).	在你最冲动的时候（比如深夜）设置锁定。
+Set the PIN before you need it, it is the only way to turn protection off inside Zenith.	提前设好密码，这是在 Zenith 内关闭保护的唯一方式。
+Set the volume level for the alarm	设置闹钟音量
+Set when a new day begins	设置新的一天从几点开始
+Set your protection PIN	设置保护密码
+Settings > Accessibility > Zenith	设置 › 无障碍 › Zenith
+Settings > Privacy & Data > Private & Hidden Apps > Private	设置 › 隐私与数据 › 隐私与隐藏应用 › 隐私
+Settings cards for allowed apps, wind-down notification, DND, and restrictions.	允许应用、放松通知、勿扰和限制的设置卡片。
+Setup Required	需要先设置
+Setup Wizard	设置向导
+Seven Up	七连
+Share crash report	分享崩溃报告
+Share log	分享日志
+Share your profile card	分享你的资料卡
+Shared once	已共享一次
+Shares a single daily limit across all tracked apps while maintaining a per-app breakdown of today's videos.	所有追踪应用共用同一个每日上限，同时保留今日按应用的视频明细。
+Sheet Customization	面板自定义
+Sheet fills the entire screen	面板铺满整屏
+Shield Bearer	持盾者
+Shield this app	保护此应用
+Shielded Apps Snapshot	护盾应用快照
+Shielded Apps, Whitelisted Apps, and Trigger Apps each open a full-screen multi-app selector with search, select all, and per-app checkboxes.	护盾应用、白名单应用和触发应用都会打开一个全屏多选器，支持搜索、全选和逐项勾选。
+Shields block or gate chosen apps and websites whenever you try to open them.	护盾会在你试图打开选定的应用和网站时拦截或延后放行。
+Short Video	短视频
+Shorts & Reels	短视频与 Shorts
+Shorts Spotter	短视频侦察兵
+Show Content A	显示内容 A
+Show Content B	显示内容 B
+Show Current Event	显示当前事件
+Show a floating HUD with remaining time when an app is allowed	应用被放行时用浮动 HUD 显示剩余时间
+Show all dates including today and those with existing records	显示所有日期，包括今天和已有记录的日子
+Show banner on Home	在主页显示横幅
+Show current calendar event during app delay	应用延迟打开期间显示当前日历事件
+Show details	显示详情
+Show indicator for database records in usage graphs	在使用图表中标记数据库记录
+Show persistent warning notification	显示常驻警告通知
+Show remaining time pill when app is open	应用打开时显示剩余时间胶囊
+Show technical details	显示技术细节
+Show the 5-minute usage glimpse HUD immediately	立即显示 5 分钟使用一瞥 HUD
+Show the info button in the top bar for help about each screen	在顶部栏显示信息按钮，查看各页面帮助
+Show this code to your camera\nto simulate scanning	把这个码展示给相机\n以模拟扫码
+Show your total screen time in the mindful pause overlay	在正念暂停浮层上显示你的总屏幕时间
+Shown when Zenith stops unexpectedly	在 Zenith 意外停止时显示
+Shows a success state when everything already looks good.	数据看起来都正常时显示成功状态。
+Shows today's screen time against your daily target with a live progress bar and current streak.	用实时进度条显示今日屏幕时间与每日目标的对比，以及当前连续天数。
+Shows today's usage against this app's limit/goal, yesterday comparison, trend, and streak.	显示今日使用与该应用上限/目标的对比、与昨日的比较、趋势和连续天数。
+Shows your banner, photo, name, and bio (tap the edit icons to change them).	显示你的横幅、照片、名字和简介（点编辑图标即可修改）。
+Silence notifications during bedtime	就寝期间静音通知
+Silent Sleeper	静默睡眠者
+Silent alarm reminders	静音闹钟提醒
+Single app scenario using the current app	用当前应用进行单应用场景
+Skip Break	跳过休息
+Skip allowance per refresh period	每个刷新周期可跳过的次数
+Skip to End	跳到结尾
+Sleep behind do-not-disturb	在勿扰模式后安睡
+Slide to adjust height.\nBottom stays fixed, top expands.	滑动调整高度。\n底部固定，顶部展开。
+Sliders and switches let you set the size/duration of each task type independently.	滑块和开关可以分别设定每种任务类型的规格/时长。
+Sliders commit on release, so drag freely until the value feels right.	滑块松手才生效，可以随便拖到合适的值。
+Small steps lead to big changes.	小步也能带来大改变。
+Smart Data Repair	智能数据修复
+Smart Repair complete: Hourly stats recalculated from system logs.	智能修复完成：已根据系统日志重算每小时统计。
+Smart Repair on Refresh	刷新时智能修复
+Smart Wake Reminder	智能叫醒提醒
+Snooze Duration	贪睡时长
+Snooze Used Up	贪睡次数已用完
+Snooze for $snoozeDurationMinutes minutes	贪睡 $snoozeDurationMinutes 分钟
+Snooze for 5 minutes	贪睡 5 分钟
+Snoozed Alarm	已贪睡的闹钟
+Solar Flare	太阳耀斑
+Solve a quick math problem	快速算一道题
+Solve the math problem to continue	算出这道题才能继续
+Some banking apps block access when a third-party accessibility service is detected. This notice helps you avoid being locked out.	部分银行应用检测到第三方无障碍服务会被禁止访问。这条提示帮你避免被锁在外面。
+Sort by	排序方式
+Stack trace	堆栈信息
+Standard body text for optimized reading experience in the Zenith app.	Zenith 应用中为优化阅读体验而设的标准正文。
+Standard mode reads window titles and active browser URLs for website monitoring. It never stores what you type or the content of your screen.	标准模式读取窗口标题和当前浏览器网址来做网站监测，不会存储你输入的内容或屏幕内容。
+Star on GitHub	在 GitHub 上点星
+Start	开始
+Start Focus	开始专注
+Start Fresh (Recommended)	重新开始（推荐）
+Start Setup Wizard	启动设置向导
+Start from a preset, then flip 'Use Custom Variable' to fine-tune individual axes.	先选一个预设，再打开「使用自定义可变」，逐轴微调。
+Start/end time pickers, weekday selector, and a Disable Lockdown button.	开始/结束时间选择器、星期选择器和「关闭锁定」按钮。
+Statistic Experience	统计体验
+Stats onboarding triggered	已触发统计引导
+Status Notification	状态通知
+Stay Strong	坚持下去
+Stay Up to Date	保持更新
+Stay focused and mindful.	保持专注与觉察。
+Step ($stepsDone)	步骤（$stepsDone）
+Still going, check at a normal pace	还在进行，按正常节奏检查
+Stop	停止
+Stop Alarm	停止闹钟
+Stop Preview	停止预览
+Store Notification Contents	存储通知内容
+Streak Achievement!	连续成就！
+Streak Eternal	永恒连续
+Streak Guardian	连续守护
+Streak Legend	连续传奇
+Streak Warden	连续看守
+Streak in a Bag	稳稳的连续
+Streak in a Cup	攥在手里的连续
+Streak recovery completed successfully!	连续天数恢复成功！
+Strict Enforcer	严格执法者
+Suggested categories are automatically detected to help you categorize common apps instantly.	会自动识别建议分类，帮你瞬间归类常用应用。
+Sunrise Chaser	追光者
+Sunrise Club	晨光俱乐部
+Support Development	支持开发
+Saves message title and body for restoring after focus sessions. When disabled, only app package names are logged.	保存消息标题和正文，以便专注会话结束后恢复。关闭后只记录应用包名。
+Schedule a test goal caller alarm to fire after 10 minutes (tests screen-off behavior)	预约 10 分钟后触发一次测试目标提醒（用于测试息屏行为）
+Shield settings are locked because your remaining limit is less than 50%. You can only save changes that make the shield more restrictive (e.g., lower limit) to prevent bypassing.	剩余上限不足 50%，护盾设置已锁定。此时只能保存让护盾更严格的修改（如调低上限），以防绕过。
+Surfaces your active Goals and Shields so you always know what is protecting your attention.	展示生效中的目标和护盾，让你随时知道是什么在守护注意力。
+Swipe an alarm row left/right for edit and delete actions.	左右滑动闹钟条目可编辑或删除。
+Swipe for more	滑动查看更多
+Swipe or pick custom	滑动或自选
+Switch Puzzle	开关拼图
+Sync & Maintenance	同步与维护
+Sync & Maintenance options like Sync on Entry.	同步与维护选项，例如进入时同步。
+Sync on Entry	进入时同步
+Sync with OS	与系统同步
+System Core	系统核心
+System Recorded	系统已记录
+System Stats Breakdown	系统统计细分
+System Usage (21 Days)	系统使用（21 天）
+System Usage Fetch (Debug)	系统使用抓取（调试）
+System data only	仅系统数据
+System permission states (granted or not, no details).	系统权限状态（是否授予，不含细节）。
+TOP APPS (LIFETIME)	最常用应用（累计）
+TTS Interval	语音间隔
+TTS Test	语音测试
+TTS init failed (status: $status)	语音引擎初始化失败（状态：$status）
+Tabs for Custom text, Scale specimens, and Presets, plus sliders for global font axes.	「自定义文本」「字号样张」「预设」三个标签页，以及全局字体轴滑块。
+Tag Hoarder	标签囤积者
+Tag ID	标签 ID
+Tag ID: $success	标签 ID：$success
+Tag saved!	标签已保存！
+Take $rounds deep breaths	深呼吸 $rounds 轮
+Take $steps steps away and back	走开 $steps 步再回来
+Talk After	之后讲话
+Tap $remaining more times for Developer Mode	再点 $remaining 次开启开发者模式
+Tap + to add an alarm	点 + 添加闹钟
+Tap a donut segment to highlight that category across the charts.	点按环形图的一段，可在所有图表中高亮该分类。
+Tap an NFC tag to proceed	点按 NFC 标签以继续
+Tap an activity bar to see exactly which apps were used at that hour.	点按活动柱，可查看该小时具体用了哪些应用。
+Tap an unlocked reward to equip it, tap again to unequip.	点按已解锁的奖励即可装备，再点一次卸下。
+Tap any app or website row to open the category picker and assign it to a new category.	点按任意应用或网站行即可打开分类选择器，把它归到新分类。
+Tap any hour bar to expand its app breakdown; tap the Time Profile card to jump to your peak hour.	点按任意小时柱可展开应用明细；点按「时间画像」卡片可跳到你的高峰时段。
+Tap one of your registered NFC tags to proceed	点按你注册过的 NFC 标签以继续
+Tap the dashboard to change your daily target, presets like 2h/4h/6h are available.	点按仪表盘可修改每日目标，提供 2 小时/4 小时/6 小时等预设。
+Tap to expand custom tuning	点按展开自定义调参
+Tap to open the scanner, then hold a registered tag near your phone	点按打开扫描器，然后把已注册的标签靠近手机
+Tap to select app	点按选择应用
+Tap to view the error details and send a report	点按查看错误详情并发送报告
+Tap to watch live	点按查看实时数据
+Tapping a badge opens its detail: tier ladder (before, current, next) and unlock dates.	点按徽章可查看详情：等级阶梯（前一级、当前、下一级）和解锁日期。
+Target Number	目标数字
+Target Setter	目标设定者
+Target set	目标已设定
+Task Type	任务类型
+Task type cards with individual switches (waiting, breathing, walk, QR/NFC scan, number slide, switch, math, counting, typing, goal-app choice).	各任务类型的卡片，带独立开关（等待、呼吸、走动、扫码/NFC、数字滑块、开关、数学、数数、打字、选择目标应用）。
+Test Achievement Banner	测试成就横幅
+Test Alarm Overlay	测试闹钟浮层
+Test Android Text-to-Speech engine compatibility	测试 Android 文字转语音引擎兼容性
+Test Bottom Sheet Expand	测试底部面板展开
+Test Crash (Background Thread)	测试崩溃（后台线程）
+Test Crash (Background, 5s)	测试崩溃（后台，5 秒）
+Test Crash (Composition)	测试崩溃（组合阶段）
+Test Crash (Main Thread)	测试崩溃（主线程）
+Test Goal Caller (10 min)	测试目标提醒（10 分钟）
+Test Goal Overlay	测试目标浮层
+Test TTS	测试语音
+Test Text-to-Speech engine with custom text	用自定义文本测试文字转语音引擎
+Test Update Sheet	测试更新面板
+Test Usage Glimpse	测试使用一瞥
+Test Variable Font	测试可变字体
+Test more than 2 Apps	测试超过 2 个应用
+Test with Zenith	用 Zenith 测试
+Test with random app	用随机应用测试
+Test with selected app	用选中的应用测试
+Test: Time for $testAppName?	测试：$testAppName 时间到了？
+Text inputs for setting limits, including the shared daily limit and individual app caps in a per-app usage list.	用于设定上限的输入框，包括共享每日上限和按应用使用列表中的单独上限。
+Text to speak	要朗读的文本
+The break overlay is intentionally unskippable, that's the point.	休息浮层故意不能跳过，这正是它的意义。
+The central hub for building distraction controls: app & website Shields, usage Goals, and blocking Schedules.	构建干扰控制的中枢：应用与网站护盾、使用目标和拦截计划。
+The header switch quickly enables/disables the whole feature.	顶部开关可快速启用/关闭整个功能。
+The record list (with an analysing loader) and a Manage Carryover FAB for reviewing/deleting hourly carryover entries grouped by hour.	记录列表（带分析中的加载动画），以及一个「管理结余」悬浮按钮，可按小时查看/删除结余记录。
+Theme Explorer	主题探索者
+Theme Mode	主题模式
+Theme Stylist	主题造型师
+Theme, Fonts, Dynamic Colors, and Layout	主题、字体、动态取色与布局
+Theme/font selectors, toggles for Dynamic Color and Expressive Colors, and layout switches.	主题/字体选择器、动态取色与表现力配色开关，以及布局开关。
+These records exist in the hourly breakdown for today. Delete entries that look incorrect.	这些记录存在于今天的每小时明细中，可删除看起来不对的条目。
+This demonstrates content transition.\nTap the button below to toggle.	这是内容过渡效果演示。\n点下方按钮切换。
+This device has no NFC hardware.	此设备没有 NFC 硬件。
+This device has no NFC hardware. You can still add tag IDs manually.	此设备没有 NFC 硬件，但你仍可手动添加标签 ID。
+This screen shows usage history data fetched directly from Android's UsageStatsManager events, specifically processed to match Digital Wellbeing's screen-time calculation logic.	此页面显示直接从 Android 的 UsageStatsManager 事件中获取的使用历史，并按数字健康的屏幕时间计算逻辑处理。
+This task suggests one of your goal apps from the Focus tab whenever you pause. No extra settings are needed here.	每次暂停时，这个任务会从「专注」里挑一个你的目标应用，这里无需额外设置。
+Throw an uncaught exception on a worker thread and open the crash screen	在后台线程抛出未捕获异常并打开崩溃页
+Throw an uncaught exception on the UI thread and open the crash screen	在 UI 线程抛出未捕获异常并打开崩溃页
+Throw while this screen recomposes and open the crash screen	在此页面重组时抛异常并打开崩溃页
+Time Banker	时间银行家
+Time Limit	时间上限
+Time Lord	时间领主
+Time Tycoon	时间大亨
+Time Vault	时间保险库
+Time distribution	时间分布
+Time is almost up, check more often	时间快到了，检查得更频繁
+Time limit	时间上限
+Time needed on selected apps	在所选应用上所需的时间
+Time's up, sequence resets, try again!	时间到，顺序已重置，再试一次！
+Timetable Keeper	时间表守护者
+Titles from Initiate up to Infinite, and avatar rings growing from 1 solid color to a 5-color gradient.	称号从「入门者」一路到「无极」，头像环从单色渐变到 5 色渐变。
+To help you stay focused, Zenith needs a few permissions to monitor and shield your apps.	为了帮你保持专注，Zenith 需要几项权限来监测和保护你的应用。
+To show the shield over apps	在应用上方显示护盾
+To track app usage time	记录应用使用时长
+Today-active alarms highlight with primary-container color.	今天会响的闹钟用主色容器高亮。
+Toggle Groups	开关分组
+Toggle Zenith's behavioral modules: interface overlays, notifications, entry control, triggers, and tracking.	开关 Zenith 的行为模块：界面浮层、通知、入口控制、触发条件和追踪。
+Toggle quick categories or add custom plain-text words	切换快捷分类，或添加自定义纯文本词
+Tone down backgrounds and make containers standout	弱化背景，让容器更突出
+Too fast, wait out the penalty	太快了，等惩罚时间过去
+Top 3 lifetime apps come from an incremental snapshot so the full history is never re-summed on every open.	累计前 3 的应用来自增量快照，所以每次打开都不会重新汇总全部历史。
+Top Apps in Backup	备份中的常用应用
+Total Period	总时段
+Total Screen Time	总屏幕时间
+Total Size	总大小
+Total emergency uses spent	已用紧急次数
+Total time tracked by Zenith	Zenith 记录的总时长
+Town Crier	报晓人
+Track app usage since last charge and provide a reset option in app details	记录自上次充电以来的应用使用，并在应用详情里提供重置选项
+Track app usage with a floating pill	用悬浮胶囊记录应用使用
+Tracked 100% offline with Zenith	由 Zenith 100% 离线记录
+Tracks categorized vs uncategorized completion percentage with a wavy progress indicator and app/website counters.	用波浪进度指示器和应用/网站计数，追踪已分类与未分类的完成比例。
+Tracks continuous usage and forces a brief rest break so your eyes can recover.	追踪连续使用并在你眼睛需要恢复时强制短暂休息。
+Tracks total XP and shows progress to the next level, each level needs more XP than the last.	记录总经验并显示升级进度，每升一级需要的经验都比上一级多。
+Trend Milestones	趋势里程碑
+Triggers: pause media on overlay, Early Kick before limit, battery reset tracking; plus website auto-tracking.	触发项：浮层出现时暂停媒体、到达上限前提前提醒、充电时重置记录，以及网站自动记录。
+Try Bedtime mode	试试就寝模式
+Try Eye Care reminders	试试护眼提醒
+Try Grace Period	试试宽限期
+Try Lockdown mode	试试锁定模式
+Try Mindful Gateway	试试正念之门
+Try Pause Point	试试暂停点
+Try a different font	换个字体试试
+Try a non-default theme	试试非默认主题
+Try again	重试
+Tune exactly how each Pause Point task behaves so the difficulty matches your intent.	精确调整每种暂停点任务的表现，让难度符合你的意图。
+Tuned for everyday use.	为日常使用调校。
+Turn Notification Interception off in Privacy settings and Zenith ignores notifications even if Android notification access is still granted.	在「隐私」里关闭通知拦截后，即使 Android 的通知使用权仍然授予，Zenith 也会忽略通知。
+Turn off Store Notification Contents if you want interception without keeping message text.	如果只想拦截而不保存消息文本，请关闭「存储通知内容」。
+Turn off Zenith accessibility before opening banking apps for safety.	打开银行应用前请先关闭 Zenith 的无障碍服务，以确保安全。
+Turn on NFC for tag scan tasks	开启 NFC 以使用标签扫描任务
+Turn on NFC in system settings, then come back here.	请在系统设置里开启 NFC，然后回到这里。
+Turn on NFC to scan tags directly.	开启 NFC 即可直接扫描标签。
+Turn on strict mode on a shield	为护盾开启严格模式
+Turned off	已关闭
+Turning bedtime OFF mid-window intentionally requires the hardest confirmation (10 levers in 10 seconds).	在窗口中途关闭就寝模式需要完成最严格的确认（10 秒内拨动 10 个拉杆），这是故意的。
+Turning it on is easy on purpose; disabling takes 10 levers within 10 seconds, and time/days cannot be changed while active.	开启是特意做得很简单；关闭需要在 10 秒内拨动 10 个拉杆，且生效期间不能修改时间/日期。
+Type a specific text correctly	正确输入指定文本
+Type a website domain or URL	输入网站域名或网址
+Type anything in Custom to stress-test glyphs at large sizes.	在「自定义」里随便输入，测试大字号下的字形表现。
+Type the following sentence correctly	正确输入下面这句话
+Type the sentence above	输入上面的句子
+Type word (e.g. distraction)	输入单词（如 distraction）
+UI & Functional Testing	UI 与功能测试
+Unlock developer options	解锁开发者选项
+Unlock history	解锁记录
+Unlocked rewards turn primary-colored; locked ones stay neutral until their level is reached.	已解锁的奖励会变为主色，未解锁的保持中性色直到达到对应等级。
+Untested apps are tracked normally, but their detection logic has not been specifically fine-tuned.	未测试的应用会正常记录，但它们的检测逻辑没有专门调校过。
+Until I resume	直到我手动恢复
+Unused Hours	闲置时段
+The 5th ring of each color group is animated: Rose shines, Lagoon, Candy, Spring, and Eternity spin.	每组第 5 个圆环是动态的：Rose 会闪耀，Lagoon、Candy、Spring 和 Eternity 会旋转。
+Unused Hours pauses monitoring overnight; Instant Detection uses the Accessibility Service for immediate checks.	「闲置时段」会在夜间暂停监测；「即时检测」则借助无障碍服务即时检查。
+Up early (05:00-07:00)	早起（05:00–07:00）
+Updates & Improvements	更新与改进
+Updates & Improvements in v1.6	v1.6 的更新与改进
+Updates are checked automatically on open if enabled; otherwise use the manual check button.	开启后打开应用会自动检查更新，否则请用「检查更新」按钮。
+Usage Duration	使用时长
+Usage Efficiency	使用效率
+Usage Glimpse	使用一瞥
+Usage Sync	使用同步
+Usage Tracking	使用追踪
+Usage history and notification logs stay on this device. Android cloud backup is blocked; local backups you create include the full database.	使用历史和通知记录都留在本机。Android 云备份已屏蔽；你自己创建的本地备份会包含完整数据库。
+Usage history calendar (tap a bar to inspect a specific day) and an expandable Top Used Apps list.	使用历史日历（点按柱状图查看具体某天）和可展开的「最常用应用」列表。
+Usage syncs here once tracking runs.	开始追踪后，使用数据会同步到这里。
+Use Android system usage to fill history for previous days.	用 Android 系统使用数据补齐之前几天的历史。
+Use Anyway	仍然使用
+Use Custom Variable	使用自定义可变
+Use certain app for completion	用指定应用完成任务
+Use copy/save to keep configurations you like before experimenting further.	继续试验前，先用复制/保存留住你喜欢的配置。
+Use it to verify whether a mismatch comes from Android itself or from Zenith's storage.	可以用它判断数据对不上是 Android 本身的问题，还是 Zenith 存储的问题。
+Use the new Material 3 Expressive floating navigation	使用新版 Material 3 Expressive 浮动导航
+Use the pencil icon in the top bar to open this app's shield/goal settings sheet.	用顶部栏的铅笔图标打开该应用的护盾/目标设置面板。
+Use this read-only inspector to sanity-check numbers seen on charts.	用这个只读检查器核对图表上的数字。
+Use your profile banner in the Daily Screen Time card	在「每日屏幕时间」卡片中使用你的资料横幅
+Used when nothing else is active	在其他规则都不生效时使用
+User Identity	用户身份
+User Preferences	用户偏好
+Uses Accessibility ONLY for detecting app switches/launches (for mindful messages and shields). Disables reading screen content, node trees, text changes, and web URL tracking.	无障碍权限只用于检测应用切换/启动（用于正念提示和护盾），会关闭读取屏幕内容、节点树、文字变化和网页网址记录。
+Uses for blocked apps	用于被拦截的应用
+Uses for restricted apps	用于受限应用
+Values you choose here are what the Pause Point overlay will actually use.	你在这里选的值，就是暂停点浮层实际会用的。
+Variable-font playground for testing type scales, presets, and axis values.	可变字体试验场，用于测试字阶、预设和轴数值。
+Version : $versionName ($versionCode) [$flavor]	版本：$versionName ($versionCode) [$flavor]
+Version, device and sanitized settings plus recent logs are usually enough to reproduce and fix a bug. App package names in logs are redacted before export.	版本、设备信息、脱敏设置加上最近日志通常足够复现并修复问题。导出前日志中的应用包名会被脱敏。
+Very Far (>1h)	非常远（>1 小时）
+Very Sunny	阳光灿烂
+Vibrate device when alarm rings	闹钟响时振动设备
+View 1:1 usage history duplication from system only	仅从系统查看 1:1 的使用历史对照
+View Changelog	查看更新日志
+View Repository	查看仓库
+View System Usage Fetch	查看系统使用抓取
+View and manage all recorded usage data	查看并管理所有已记录的使用数据
+View database and goal/shield operation logs in real-time	实时查看数据库和目标/护盾操作日志
+View development and sneak peaks	查看开发进展与抢先预览
+View overlay show/hide lifecycle and detection logs in real-time	实时查看浮层显示/隐藏生命周期和检测日志
+View the most recent crash caught by Zenith	查看 Zenith 最近捕获的崩溃
+Voice of Goals	目标之声
+Volume increases slowly from 0 to full	音量从 0 缓慢升到最大
+Wait $label before reopening	要等 $label 才能重新打开
+Wait for $durationSeconds seconds before proceeding	等 $durationSeconds 秒后继续
+Wait for a set duration before continuing	等待设定的时长后继续
+Wake device with a dialer-like UI for this app	用类似拨号界面唤醒设备来打开此应用
+Wake up by using selected apps	通过使用指定应用来叫醒你
+Wake up now and use your phone so the alarm doesn't need to ring again!	现在醒来用一下手机，闹钟就不必再响了！
+Wake up, it's $timeText	起床了，现在是 $timeText
+Wake-Up Verification	醒来验证
+Wake-Up Verified!	已验证清醒！
+Walk a certain number of steps	走够指定步数
+Walk naturally, your steps are counted by the accelerometer	自然走动即可，步数由加速度计统计
+Wall Raiser	筑墙者
+Warm Up	热身
+Watch the preview while dragging the opacity slider to find a level that's visible but not blinding.	拖动透明度滑块时看预览，找到看得清又不刺眼的值。
+Web Surfer	冲浪者
+Web Watcher	网页守望者
+Website Blocker	网站拦截
+Website blocked by Zenith	网站已被 Zenith 拦截
+Website blocking requires the Accessibility Service to be enabled.	拦截网站需要先启用无障碍服务。
+Website shielding needs the Accessibility Service enabled.	网站护盾需要启用无障碍服务。
+Websites Zenith has tracked while you browse. Remove any website you no longer want to keep.	Zenith 在你浏览时记录下的网站。不再需要的可以移除。
+Weekend Regular	周末常客
+Weekend Veteran	周末老手
+Weekends tracked with activity	有活动的周末数
+Weekly Edit Lock	每周编辑锁
+Welcome Back	欢迎回来
+Welcome to Zenith. This is a Text-to-Speech test.	欢迎使用 Zenith。这是一次文字转语音测试。
+What Android may back up: Zenith preferences (theme, targets, private and hidden apps) and lightweight app state such as streaks, timers, and the last known daily total. Usage history and notification logs are not included.	Android 可能备份的内容：Zenith 偏好（主题、目标、隐私与隐藏应用）以及连续天数、计时器、上次每日总量这类轻量状态。使用历史和通知记录不包含在内。
+What Zenith can read	Zenith 能读取什么
+What it does	它的作用
+What will be included	将包含的内容
+What you need to do	你需要做什么
+What you'll see	你会看到什么
+When an interception fires, a random enabled task must be completed before continuing.	触发拦截时，必须完成一个随机启用的任务才能继续。
+When the notification was posted, so Zenith can restore it after a focus session or schedule.	通知发布的时间，方便 Zenith 在专注会话或计划结束后恢复它。
+While active, a full-screen rest overlay appears when work time expires.	生效期间，工作时间结束时会出现全屏休息浮层。
+While the window is active, shields, schedules, and bedtime will not block any apps (up to 2 hours). Weekly Edit Lock is off, so these settings can be edited at any time. Turning it on restricts changes to one per week, with a confirmation before each one.	窗口生效期间，护盾、计划和就寝都不会拦截应用（最长 2 小时）。每周编辑锁已关闭，所以这些设置随时可改；开启后每周只能改一次，且每次修改前都会确认。
+While the window is active, shields, schedules, and bedtime will not block any apps (up to 2 hours). With Weekly Edit Lock on, changing the window or days is limited to one change per week. Applying a change starts a 7-day edit lock. The lock only pauses editing of these settings; your app blocking outside the window is never affected.	窗口生效期间，护盾、计划和就寝都不会拦截应用（最长 2 小时）。开启每周编辑锁后，修改窗口或日期每周只能改一次，每次修改会启动 7 天编辑锁。锁只限制这些设置的编辑，窗口之外的应用拦截完全不受影响。
+Whitelist the launcher or a trusted app if you still need to reach a shielded app on purpose.	如果确实需要刻意打开带护盾的应用，请把桌面或某个信任的应用加入白名单。
+Whitelist: apps you pick skip schedules, shields, goals & Pomodoro	白名单：你选中的应用会跳过计划、护盾、目标和番茄钟
+Whitelisted apps stay exempt, so they can still open shielded apps without being redirected.	白名单应用始终豁免，可以打开带护盾的应用而不会被弹回。
+Why does this happen?	为什么会这样？
+Why it's needed: to detect app launches instantly so Zenith can show mindful messages and shields.	为什么需要：为了即时检测应用启动，Zenith 才能弹出正念提示和护盾。
+Why it's needed: to pause distracting notifications during active schedules or Pomodoro sessions and optionally restore them afterwards.	为什么需要：为了在计划或番茄钟会话期间暂停干扰性通知，并在之后选择性恢复。
+Widget Wall	小组件墙
+Wind Down Notification	放松通知
+Wind Down Restrictions	放松限制
+Wind Downer	放松达人
+With Icons	含图标
+Without this permission Zenith can't verify app usage.	没有这项权限，Zenith 无法核实应用使用情况。
+Work Time	工作时间
+Work, study, and tools that move you forward	工作、学习和能推动你前进的工具
+Wrap-around times are supported, so windows can span midnight.	支持跨零点时段，窗口可以跨越午夜。
+Write usage data to storage	把使用数据写入存储
+Write your own sentence to type	自己写一句要输入的文本
+Wrong code, scan one of your saved QR codes	密码不对，请扫描你保存过的二维码
+Wrong tag, use one of your registered tags	标签不对，请使用你注册过的标签
+XP Deity	经验之神
+XP Legend	经验传奇
+XP Stacker	经验堆叠者
+XP Tycoon	经验大亨
+XP Vault	经验保险库
+XP is awarded once per day: shields pay for unused headroom, goals pay for reaching or passing the target.	经验每天结算一次：护盾奖励你省下的余量，目标奖励你达成或超过目标。
+You Got This	你可以的
+You are capable of amazing things.	你有能力做成了不起的事。
+You are most active during core working hours. Maintain your momentum throughout the day.	你在核心工作时段最活跃，全天保持这个势头。
+You can tap the box above to pick a different file any time.	随时可以点上面的框换一个文件。
+You choose which task types may appear from the toggles below.	用下面的开关选择可能出现哪些任务类型。
+You have unlocked this avatar border. Equip it to display on your profile avatar.	你已解锁这个头像边框，装备后会显示在资料头像上。
+You proved you're awake!	你证明自己醒了！
+You used all your bonus uses for today.\nProgress: $percentage%, keep going to unlock more!	今天的额外次数已用完。\n进度：$percentage%，继续努力可解锁更多！
+You will need this PIN to turn protection off.	关闭保护时需要这个密码。
+You're all caught up	你都看完了
+You've accumulated $hours hours of focused time this week!	本周你已累计专注 $hours 小时！
+You've kept under your screen time target for $days days in a row!	你已连续 $days 天低于屏幕时间目标！
+Your Categories	你的分类
+Your XP level, level rewards, and daily XP history.	你的经验等级、等级奖励和每日经验历史。
+Your controls	你的控制项
+Your daily dashboard for screen time, streaks, and quick access to everything Zenith offers.	你的每日仪表盘：屏幕时间、连续天数，以及 Zenith 各项功能的快捷入口。
+Your data has been automatically backed up as $fileName	你的数据已自动备份为 $fileName
+Your device has no accelerometer. Tap to count instead.	你的设备没有加速度计，请改为点按计数。
+Your equipped title also appears on the shared profile card.	装备的称号也会显示在分享的资料卡上。
+Your file is ready. Please attach it to a GitHub issue so it can be investigated.	文件已准备好，请把它附加到 GitHub issue 以便排查。
+Your identity, lifetime top apps, activity heatmap, streak, XP level, and achievements, all computed offline.	你的身份、累计常用应用、活跃热力图、连续天数、经验等级和成就，全部离线计算。
+Your personalized configuration.	你的个性化配置。
+Your saved data is not loaded	已保存的数据未加载
+Your usage has been safely saved.	你的使用记录已安全保存。
+ZENITH PROFILE	ZENITH 资料
+Zenith Button Gallery	Zenith 按钮陈列
+Zenith Master	Zenith 大师
+Zenith Guided Path — Zenith Master\n$summary	Zenith 引导路径 · Zenith 大师\n$summary
+Zenith Monitor Service	Zenith 监测服务
+Zenith Soul	Zenith 灵魂
+Zenith can be uninstalled like any other app.	Zenith 和其他应用一样可以正常卸载。
+Zenith can't track usage without this permission. Progress stays at 0.	没有这项权限，Zenith 无法记录使用，进度会一直是 0。
+Zenith crash report	Zenith 崩溃报告
+Zenith is active	Zenith 已生效
+Zenith is up to date!	Zenith 已是最新版本！
+Zenith needs device administrator status so it cannot be uninstalled or silenced without your PIN.	Zenith 需要设备管理员权限，这样在没有密码的情况下无法被卸载或停用。
+Zenith needs these permissions to function properly and help you stay focused.	Zenith 需要这些权限才能正常工作并帮你保持专注。
+Zenith ships with these defaults, so nothing changes until you edit them	Zenith 默认就是这些设置，你不改它们就不会有任何变化
+Zenith suggests a category for well-known apps and sites. Pick one to override it, or choose Uncategorized to clear your choice.	Zenith 会为常见应用和网站建议分类。选一个可覆盖建议，或选「未分类」清除你的选择。
+Zenith test crash (background thread)	Zenith 测试崩溃（后台线程）
+Zenith test crash (composition)	Zenith 测试崩溃（组合阶段）
+Zenith test crash (delayed background)	Zenith 测试崩溃（延迟后台）
+Zenith test crash (main thread)	Zenith 测试崩溃（主线程）
+Zenith uses Android notification access to pause distracting alerts during focus sessions and schedules, then restore them afterwards.	Zenith 通过 Android 通知使用权，在专注会话和计划期间暂停干扰性提醒，之后再恢复。
+Zenith was deactivated outside the app. Re-activate to restore protection.	Zenith 已在应用外被停用，请重新激活以恢复保护。
+Zenith's accessibility service must be active, as scroll detection requires full accessibility mode.	Zenith 的无障碍服务必须处于开启状态，因为滑动检测需要完整无障碍模式。
+Zenith's accessibility service must stay enabled for app switches to be detected.	需要保持 Zenith 的无障碍服务开启，才能检测应用切换。
+Zenith's limited accessibility mode hides scroll events, so reels cannot be counted. Turn it off in Privacy for this feature to work.	Zenith 的限制版无障碍模式会屏蔽滑动事件，因此无法统计短视频。要使用此功能，请在「隐私」里关掉它。
+Zenith's regular history uses a combination of database records and system snapshots. This debug view is 'stateless' and re-processes system events every time.	Zenith 的常规历史由数据库记录和系统快照共同构成。这个调试视图是「无状态」的，每次都会重新处理系统事件。
+[TEST] Your goal setting suggests it's time to open $testAppName and make some progress!	[测试] 你的目标设置提醒你：该打开 $testAppName 推进一下了！
+Your energy increases as the day gets darker. Perfect for reflection or creative projects.	天色越暗你越有精神，很适合反思或做创意项目。
+e.g. Stay focused and mindful.	例如：保持专注与觉察。
+e.g. push-ups	例如：俯卧撑
+e.g. youtube, twitter, notion	例如：youtube、twitter、notion
+e.g., Work, Study, Focus	例如：工作、学习、专注
+grain of salt	仅供参考
+keep notes	记点笔记
+night streak	夜间连续
+no upcoming schedule	没有即将开始的计划
+screen time	屏幕时间
+vs last	与上次相比
+over the row	超出这一行
+not be entirely accurate	可能不完全准确
+after limit action	到达上限后的动作
+candy crush	糖果传奇
+prime video	Prime Video
+banking app	银行应用
+window label	窗口标签
+window changed	窗口已改变
+content source	内容来源
+left surface	左侧界面
+in-app window	应用内窗口
+other tab	其他标签页
+other tab selected	已选择其他标签页
+scroll source	滑动来源
+surface scan	界面扫描
+script count	脚本数量
+script limit	脚本上限
+script viewer	脚本查看器
+service destroy	服务已销毁
+sheet off	面板关闭
+swipe at limit	到上限时滑动
+switched to $pkg	已切换到 $pkg
+untracked app	未追踪的应用
+Your name, bio, avatar or banner \u2022 Raw QR / NFC values \u2022 App package names (redacted as <redacted>) \u2022 Raw backup folder URI	你的名字、简介、头像或横幅 • 原始二维码 / NFC 值 • 应用包名（脱敏为 <redacted>） • 原始备份文件夹 URI
+# Zenith v1.6.4\n[QOL]\n## What's New\n* ✨ Added Gleam major update badge and interactive changelog viewer in About.\n* 🎨 Enhanced image rendering inside changelog dialogs and bottom sheets.\n* 🚀 Improved Guided Path onboarding animations.	# Zenith v1.6.4\n[体验优化]\n## 新增内容\n* ✨ 在「关于」中加入 Gleam 大版本更新徽章和可交互的更新日志查看器。\n* 🎨 优化更新日志弹窗和底部面板中的图片渲染。\n* 🚀 改进引导路径的动画。
+# Zenith v1.6.3.1\n[Bug Fixes]\n* 🐛 Bug fixes and stability improvements.	# Zenith v1.6.3.1\n[问题修复]\n* 🐛 修复若干问题并提升稳定性。
+# Zenith v1.6.3\n[Performances]\n* 🚀 Performance optimizations and dependency updates.	# Zenith v1.6.3\n[性能]\n* 🚀 性能优化与依赖更新。
